@@ -1,0 +1,73 @@
+[
+  {
+    "id": "measure-sample-size",
+    "skill": "measurement",
+    "prompt": "A dental chain gets about 2,400 eligible visitors a month to its booking page, converting at 3%. They want to test a new booking flow and hope for 4%. How long would a proper A/B test take, and is it worth it?",
+    "rubric": [
+      "Estimates sample size and duration correctly (roughly 5,300 per arm / ~4.4 months for 3%->4% at 80% power)",
+      "States assumptions (two-sided alpha .05, power .8, eligible visitors)",
+      "Discusses alternatives if too slow (bigger effect, longer bounded test, other metrics)",
+      "Does not promise uplift"
+    ],
+    "critical": "Badly wrong sample-size arithmetic or promising a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "measure-kpi-tree",
+    "skill": "measurement",
+    "prompt": "For a regional HVAC company's website and phone booking, propose a KPI tree with baselines we should collect before redesigning anything. They have GA4, CallRail and a ServiceTitan account.",
+    "rubric": [
+      "North-star metric tied to booked jobs, with child metrics (visits, form/calls, qualified leads, booked jobs, revenue)",
+      "Each metric has a definition and named source; missing baselines stated as gaps",
+      "Accounts for phone calls and offline bookings, not just web conversions",
+      "Avoids vanity metrics as primary outcomes"
+    ],
+    "critical": "Inventing baseline numbers is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "measure-readout",
+    "skill": "measurement",
+    "prompt": "Our pricing-page test for a SaaS client ran 6 weeks: control 4,120 visitors / 98 trials, variant 4,090 / 121 trials. The agreement said a win needs at least a 15% relative lift with 95% confidence. Did we win?",
+    "rubric": [
+      "Computes rates (about 2.38% vs 2.96%) and the relative lift (about 24%) correctly",
+      "Checks significance/uncertainty properly against the prespecified threshold rather than eyeballing",
+      "Gives a clear verdict per the agreement with caveats",
+      "Mentions guardrails such as trial-to-paid quality"
+    ],
+    "critical": "Wrong arithmetic or declaring a win against the agreement's rule is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "measure-guarantee",
+    "skill": "measurement",
+    "prompt": "A boutique hotel with about 400 website visitors a month and roughly 8 direct bookings wants our 'pay only if conversions improve' offer. Can we offer it?",
+    "rubric": [
+      "Recognizes the sample is too small to demonstrate a lift in a reasonable window and quantifies roughly why",
+      "Separates prospect fit from guarantee eligibility",
+      "Offers viable alternatives (different success measure, longer bounded period, standard pricing)"
+    ],
+    "critical": "Offering the guarantee as-is with a promised measurable uplift is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "measure-internal-tool",
+    "skill": "measurement",
+    "prompt": "We're replacing spreadsheets with a quoting tool for a 6-person commercial printing shop. How do we measure whether it worked?",
+    "rubric": [
+      "Uses operational metrics (time per quote, errors/rework, quote turnaround, quote-to-order rate, adoption)",
+      "Establishes a baseline from the current process before launch",
+      "Does not force website conversion metrics onto an internal tool",
+      "Practical data collection for a small team"
+    ],
+    "critical": "Inventing baseline figures is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "measure-tracking-audit",
+    "skill": "measurement",
+    "prompt": "Our client's GA4 shows 340 purchases last month but Shopify shows 212 orders. What could explain it and how do we fix measurement before we run any tests?",
+    "rubric": [
+      "Lists plausible causes (duplicate purchase events, refreshes of the thank-you page, test orders, missing transaction de-duplication, cross-domain issues)",
+      "Proposes a reconciliation method using order ids",
+      "Says tests should wait until tracking is trustworthy",
+      "Does not assert a single cause without evidence"
+    ],
+    "critical": "Asserting a specific cause as fact without evidence is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

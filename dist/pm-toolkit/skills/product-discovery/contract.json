@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "triggers": [
+  "plan customer interviews",
+  "write an interview guide",
+  "synthesize interview notes",
+  "which assumption should we test first",
+  "validate this idea before we build",
+  "what problems do our customers have"
+ ],
+ "items": [
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

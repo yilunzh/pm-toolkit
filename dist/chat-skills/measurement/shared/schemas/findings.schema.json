@@ -1,0 +1,42 @@
+{
+  "$id": "findings",
+  "title": "Audit findings (01-audit/findings.json)",
+  "description": "Written by digital-audit (consumer track) and process-audit (internal track). Each finding is an observation with checkable evidence, not a recommendation alone.",
+  "type": "object",
+  "required": ["schema_version", "stamp", "subject", "track", "findings"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stamp": {"$ref": "common#/$defs/stamp"},
+    "subject": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "url": {"type": ["string", "null"]},
+        "systems": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "track": {"enum": ["consumer", "internal"]},
+    "scope": {"type": "array", "items": {"type": "string"}, "description": "Journeys or workflows covered."},
+    "not_assessed": {"type": "array", "items": {"type": "string"}, "description": "What could not be checked and why (no access, no browser, logged-in states)."},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "observation", "evidence", "stage", "category", "severity", "confidence"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^F-\\d{3,}$"},
+          "title": {"type": "string", "minLength": 1},
+          "observation": {"type": "string", "minLength": 1},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common#/$defs/evidence"}},
+          "stage": {"type": "string", "description": "Journey or workflow stage, e.g. discovery, checkout, dispatch."},
+          "category": {"enum": ["conversion", "usability", "accessibility", "performance", "content", "trust", "seo", "analytics", "workflow", "data", "integration", "security", "operations"]},
+          "severity": {"$ref": "common#/$defs/severity"},
+          "confidence": {"$ref": "common#/$defs/level"},
+          "affected_metric": {"type": ["string", "null"], "description": "K-### from the KPI tree, or a plain-language metric when no tree exists."},
+          "recommendation": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

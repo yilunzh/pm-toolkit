@@ -1,0 +1,62 @@
+{
+ "## Build one coherent argument": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Diagnose and investigate": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Establish the working brief": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Independently review and iterate": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Interview before the first draft.**": {
+  "guard": {
+   "kind": "eval",
+   "ref": "interview A/B with a simulated owner (pm-toolkit PR, 0.17.0)"
+  },
+  "origin": {
+   "commit": "a556441",
+   "reason": "Interview the owner before the first draft of formulation work"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ }
+}

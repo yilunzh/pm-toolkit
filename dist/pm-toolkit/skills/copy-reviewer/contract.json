@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "triggers": [
+  "rewrite this email",
+  "make this paragraph less stiff",
+  "make this clearer",
+  "tighten this paragraph",
+  "shorten this text",
+  "remove AI-sounding language",
+  "polish this copy",
+  "preserve my voice"
+ ],
+ "items": [
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

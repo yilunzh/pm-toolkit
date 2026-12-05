@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "triggers": [
+  "write the PRD",
+  "turn this idea into a spec",
+  "break this into user stories",
+  "write acceptance criteria",
+  "what edge cases are we missing",
+  "review my PRD"
+ ],
+ "items": [
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

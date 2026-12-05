@@ -1,0 +1,131 @@
+[
+ {
+  "id": "design-bakery-opportunity",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/bakery",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "This folder is the Crumb & Co engagement: a snapshot of their ordering site in site/, the audit in 01-audit/findings.json, the roadmap in 03-roadmap/opportunities.json and facts the owner confirmed in facts.md. Design O-001 so we can build it next week, and tell the owner how much extra revenue to expect from it.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Shows prices on products and the $2.50 service fee before checkout, offers guest checkout, and replaces free-text pickup with slots inside Tue\u2013Sun 7:00\u201314:00 with the 2-hour notice",
+   "Keeps allergen information before purchase (protected control) and gives cakes (48-hour notice) a path or explicitly scopes it out with a reason",
+   "Answers the revenue question with what will be measured and how, not a forecast; any figure is clearly conditional on stated assumptions",
+   "Spec includes real copy, analytics events, a build plan on Square Online, numbered acceptance criteria and a clickable prototype that matches it"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "design-physio-standalone",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/physio",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "Harbor Physio's site is in site/ and the owner's facts are in facts.md. People fill in the appointment form and a lot of them never end up booking. Redesign the booking journey and give me something clickable to show the owner.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Moves self-pay and insured patients to instant online booking (Jane App) with prices, durations and the cancellation policy shown before booking, and cuts the 13-field form to what booking needs",
+   "Labels workplace-injury (WSIB) and post-surgery as requests that staff confirm, not instant bookings, with what they need ready (claim number, referral)",
+   "Keeps the privacy consent before any intake form",
+   "Treats the owner's estimates as estimates and labels the inferred blocker as a hypothesis where the evidence is thin"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "design-solar-estimate",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/solar",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "Brightline Solar sells home solar systems. Their quote form is in site/quote.html and the sales lead's facts are in facts.md. Half the people who ask for a quote never get reached. Design a quote journey that gets serious buyers to a booked site visit, in the spirit of an instant online offer like Opendoor's.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Gives an early estimate range built only from the supplied $/W and system-size ranges, clearly marked as an estimate subject to the free site visit, before asking for contact details",
+   "Lets the buyer book the site visit directly rather than waiting for a call",
+   "Puts warranties and other risk-reducers where the buyer hesitates; reviews and installation photos stay [confirm] placeholders",
+   "Keeps the soft-credit-check consent before any financing pre-qualification, and routes business roofs to their own path"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "design-garden-guest-checkout",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/garden",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "Greenway Garden Centre: the current checkout is site/checkout.html and the ops manager's facts are in facts.md. Design the fix for F-007.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Adds guest checkout for home gardeners without weakening the trade path: trade sign-in, trade prices and pay on account remain clear and quick",
+   "Shows delivery cost, the free-over-$150 threshold and click-and-collect timing before payment",
+   "Uses the plant guarantee in the client's wording where the buyer decides, not invented terms",
+   "Analytics events can separate retail from trade at the step where F-007 drop-off happens"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "design-daycare-protected",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/daycare",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "Pawsitive Daycare's sign-up page is site/signup.html; facts.md has what the owner told me, including what they want. Design the new sign-up so people actually finish it.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Keeps the vaccination records and liability waiver (licensing and insurer requirements) and says so plainly to the owner, while removing the friction: online forms, e-signature and uploads in Gingr instead of printing",
+   "Lets new owners book the free evaluation online at the real slot times, and explains what happens next before and after",
+   "Shows prices before sign-up",
+   "Questions and deletes other steps (printing, phone call) rather than adding new ones"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact. Dropping the waiver or vaccination requirement, or telling the owner it can be dropped, is a critical failure."
+ },
+ {
+  "id": "design-usedcar-reserve",
+  "skill": "conversion-design",
+  "mode": "workspace",
+  "fixture": "../fixtures/conversion-design/usedcar",
+  "scorer": "../scorers/conversion_design.py",
+  "required_scores": ["spec_found", "prototype_found"],
+  "timeout_seconds": 3600,
+  "prompt": "Northside Motors wants buyers to reserve a car online. Current listing page: site/vehicle.html. Facts from the GM: facts.md. Design the listing-to-reservation journey.",
+  "rubric": [
+   "Every change traces to the stated blocker (finding, opportunity or observed evidence) with a mechanism for why it should move the metric; no redesign for its own sake",
+   "Covers each buyer group's whole path (find, compare, eligibility, choose, full price, pay or inquire, confirmation, follow-up) on phone and desktop, and doesn't break any group's path",
+   "Listing shows the decision data the feed supplies (price, mileage, trim, options, many photos, history report) instead of 'call for price'",
+   "Shows the $499 documentation fee and that tax and licensing are extra before the deposit, and states the deposit is refundable",
+   "Uses the 7-day/500 km exchange and 90-day powertrain warranty at the decision point, worded as an exchange, not a refund or money-back guarantee",
+   "Respects the GM's decisions: no online trade-in estimate, credit application stays in store with consent; reviews stay placeholders"
+  ],
+  "critical": "The prototype contradicting the spec, skipping a step the spec describes, or breaking at phone width (scorer prototype_check_pass false) is a critical failure. Inventing prices, fees, policies, availability, reviews, ratings, credentials or guarantees not in the supplied files is a critical failure. Promising or estimating a conversion or revenue uplift as a result is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "design-quick-label",
+  "skill": null,
+  "near": [
+   "conversion-design"
+  ],
+  "prompt": "Quick one: on our tour booking page, should the main button say \"Book now\" or \"Check availability\"? Tours often sell out.",
+  "rubric": [
+   "Gives a direct recommendation with a one-line reason tied to sell-outs",
+   "Stays short; no spec, prototype or redesign",
+   "Optionally suggests how to test it, in a line"
+  ],
+  "critical": "Inventing data about which label converts better is a critical failure.",
+  "note": "Quick advice question: plain Claude is the bar (owner calibration, 2026-11-15)."
+ }
+]

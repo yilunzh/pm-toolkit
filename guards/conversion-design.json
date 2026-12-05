@@ -1,0 +1,532 @@
+{
+ "## Answer style": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "## Facts in copy": {
+  "guard": {
+   "kind": "check",
+   "ref": "conversion_design scorer: unsupported_numbers"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "## Passes": {
+  "guard": {
+   "kind": "check",
+   "ref": "prototype_check.py"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "## See the site first": {
+  "guard": {
+   "kind": "check",
+   "ref": "capture.py"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "## Start from the blocker": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-bakery-opportunity"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**A button says what happens.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**A design review leads with the design's goals.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "scripts/review_check.py"
+  },
+  "origin": {
+   "commit": "a33b8a0",
+   "reason": "0.12.3: an owner-approved lesson; a design review ranked unconfirmed facts above the design's goals"
+  }
+ },
+ "**A missing fact is a placeholder in place of the claim,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**A prototype is not production,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**A revision is a build.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "prototype_check.py"
+  },
+  "origin": {
+   "commit": "unknown",
+   "reason": "0.12.2: a revision re-runs word budgets and the density review; the prototype check enforces both"
+  }
+ },
+ "**Acceptance criteria.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-daycare-protected"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**An unconfirmed fact stays a placeholder everywhere:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-quick-label"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Brand.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Buyer paths.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-bakery-opportunity"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Content inventory and budgets.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Density review, by fresh eyes.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Design QA, by fresh eyes.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Design the safe default; don't hand it to the owner.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-physio-standalone"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Don't carry a fact across.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Don't narrate the interface**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Each fact once per screen.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Every claim a buyer reads needs a source:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Explain in one tap instead of a paragraph.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Fact audit, by fresh eyes.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Finish before you answer.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**In an engagement:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**In chat, give the owner summary**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Interview before the first draft.**": {
+  "guard": {
+   "kind": "eval",
+   "ref": "interview A/B with a simulated owner (pm-toolkit PR, 0.17.0)"
+  },
+  "origin": {
+   "commit": "a556441",
+   "reason": "Interview the owner before the first draft of formulation work"
+  }
+ },
+ "**Lead with what the client has that the competition doesn't**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Log the run.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "66a4bd2",
+   "reason": "0.11.0: run log, host on stamps, weekly review shadow run, eval coverage (#23)"
+  }
+ },
+ "**Measure and build.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-garden-guest-checkout"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Name the blocker, the mechanism and the metric**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-daycare-protected"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**No dark patterns.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**No dollar headline.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**No framework labels.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Nobody commits to an unknown price.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Patterns.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Prototype.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Question, delete, simplify**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Report the design and leave out your process.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Say only what you checked.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Screens and copy.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "design-garden-guest-checkout"
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Sensitive answers stay out of analytics.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Several pages are one journey.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Show what differs.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Standalone**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**State hypotheses instead of forecasts.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**The prototype and spec agree.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Use placeholders only for facts.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Use what was supplied.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ },
+ "**Walk every path.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "7d1e3f1",
+   "reason": "0.9.0: conversion-design, a house writing standard, and checks that enforce the review (#21)"
+  }
+ }
+}

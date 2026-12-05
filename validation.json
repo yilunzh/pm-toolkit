@@ -1,0 +1,11 @@
+{
+  "source_files_hash_verified": 83,
+  "generated_skill_folders": 42,
+  "relative_links_verified": 297,
+  "individual_upload_archives": 14,
+  "plugin_manifests_json_checked": 1,
+  "vendored_plugins_hash_verified": 1,
+  "claude_cli_validation": "not_run_cli_unavailable",
+  "claude_import_and_behavior": "not_tested",
+  "real_project_parity": "pending_source_artifacts_and_claude_execution"
+}

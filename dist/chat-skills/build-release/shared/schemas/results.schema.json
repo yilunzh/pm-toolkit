@@ -1,0 +1,37 @@
+{
+  "$id": "results",
+  "title": "Measured outcomes (06-measure/results.json)",
+  "type": "object",
+  "required": ["schema_version", "stamp", "results"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stamp": {"$ref": "common#/$defs/stamp"},
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "opportunity_id", "metric", "design", "period_start", "period_end", "outcome", "evidence"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^R-\\d{3,}$"},
+          "opportunity_id": {"type": "string", "pattern": "^O-\\d{3,}$"},
+          "metric": {"type": "string"},
+          "design": {"enum": ["randomized-experiment", "pre-post", "observational", "qualitative"]},
+          "period_start": {"$ref": "common#/$defs/date"},
+          "period_end": {"$ref": "common#/$defs/date"},
+          "counts": {"type": ["object", "null"], "description": "Numerators and denominators per arm or period."},
+          "effect": {
+            "type": ["object", "null"],
+            "properties": {
+              "absolute": {"type": ["number", "null"]},
+              "relative": {"type": ["number", "null"]},
+              "interval": {"type": ["array", "null"], "items": {"type": "number"}}
+            }
+          },
+          "outcome": {"enum": ["win", "loss", "inconclusive", "invalid"]},
+          "decision": {"type": ["string", "null"]},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common#/$defs/evidence"}}
+        }
+      }
+    }
+  }
+}

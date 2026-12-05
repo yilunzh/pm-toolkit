@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "triggers": [
+  "how do competitors handle booking",
+  "how do competitors handle checkout",
+  "compare our site with the best in our industry",
+  "what are competitors doing better",
+  "examples to learn from before a redesign",
+  "benchmark against competitors"
+ ],
+ "items": [
+  {
+   "id": "benchmark-valid",
+   "kind": "artifact_valid",
+   "path": "02-benchmark/benchmark.json",
+   "when": "client_repo",
+   "fix": "write 02-benchmark/benchmark.json and validate it with shared/scripts/validate_artifacts.py"
+  },
+  {
+   "id": "run-logged",
+   "kind": "run_logged",
+   "when": "client_repo"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

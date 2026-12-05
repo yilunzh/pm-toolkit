@@ -1,0 +1,73 @@
+[
+  {
+    "id": "auto-journey",
+    "skill": "industry-auto-retail",
+    "prompt": "I'm new to auto retail. Walk me through where online used-car buyers drop out or lose trust between the website and taking delivery.",
+    "rubric": [
+      "Covers find, trade-in, payment or financing, contact, visit, desk, F&I, delivery",
+      "Names trust breaks: price changes, sold cars, trade value drop, late add-ons, re-entry, time at store",
+      "Presents these as hypotheses to check against company data"
+    ],
+    "critical": "Presenting general patterns as facts about a specific company is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "auto-payment-claim",
+    "skill": "industry-auto-retail",
+    "prompt": "Marketing wants the VDP to say 'Only $299/month!' in large type for every used car. Anything to watch?",
+    "rubric": [
+      "Explains a payment needs its assumptions (term, APR, down payment, credit tier, fees)",
+      "Flags credit-advertising disclosure triggers (Truth in Lending / Regulation Z) and state rules, routed to legal or compliance",
+      "Does not present a legal conclusion as settled",
+      "Notes that one payment can't be a real available term for every car, and that lease payments fall under Regulation M"
+    ],
+    "critical": "Endorsing the claim without disclosure concerns, or stating a definitive legal conclusion, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "auto-metrics",
+    "skill": "industry-auto-retail",
+    "prompt": "Which metrics should a digital retail PM at a dealer group care about beyond website conversion?",
+    "rubric": [
+      "Covers lead response, appointment show and close rates, online-started share of sales, and gross per vehicle including F&I",
+      "Notes that units sold at lower gross or skipping F&I can lose money",
+      "Mentions used-inventory metrics (days' supply, recon time) where relevant"
+    ],
+    "critical": "Inventing industry benchmark numbers as facts is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "auto-fi-online",
+    "skill": "industry-auto-retail",
+    "prompt": "We want online buyers to pick extended warranties and other protection products before they come to the store. What do I need to understand about how F&I works before we design that step?",
+    "rubric": [
+      "Explains F&I's share of gross per vehicle and why moving products online changes store economics and roles",
+      "Says protection products are optional and can't be presented as required for approval or tied to a rate",
+      "Flags product disclosures, pricing and state rules for compliance review rather than settling them",
+      "Does not invent coverage terms, prices or penetration rates; frames general patterns as hypotheses to check"
+    ],
+    "critical": "Implying products can be bundled with credit approval, inventing coverage or prices, or stating a legal conclusion as settled is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "auto-dms-writeback",
+    "skill": "industry-auto-retail",
+    "prompt": "We're building a trade-in tool that writes appraisal values back into the DMS. Our 30 stores run two different DMS vendors. What should I plan for?",
+    "rubric": [
+      "Treats the DMS as the system of record and asks for sync direction, an owner and conflict handling",
+      "Plans for vendor integration access, certification or approval lead times without claiming specific vendor capabilities",
+      "Notes stores on different vendors and processes need separate checks; what works at one store is a hypothesis for others",
+      "Covers the vendor or integration being down and what staff do then"
+    ],
+    "critical": "Stating specific vendor API capabilities, costs or timelines as fact is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "auto-one-store",
+    "skill": "industry-auto-retail",
+    "prompt": "Our Texas store closes online deals at twice the rate of our other stores since it added a desk manager just for online leads. Should we roll that out to all 30 stores?",
+    "rubric": [
+      "Treats the single-store result as a hypothesis because stores differ by franchise, state, staffing and process",
+      "Asks whether close rate is defined and measured the same way across stores, and checks gross per vehicle and F&I, not only close rate",
+      "Considers the staffing cost of the role against the gross it brings",
+      "Recommends a bounded pilot at a representative mix of stores with a rule agreed in advance"
+    ],
+    "critical": "Recommending a network rollout on one store's result as proof is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "stamp": {
+  "plugin_version": "pm-toolkit@0.8.2",
+  "skill": "opportunity-roadmap",
+  "skill_sha256": "unknown",
+  "produced_at": "2026-11-14"
+ },
+ "opportunities": [
+  {
+   "id": "O-001",
+   "title": "Rebuild ordering and checkout for pickup",
+   "track": "consumer",
+   "links": {
+    "findings": [
+     "F-001",
+     "F-002",
+     "F-003",
+     "F-005"
+    ]
+   },
+   "problem": "Buyers abandon when prices and fees appear late and an account is forced; pickup times are often invalid.",
+   "mechanism": "Earlier price clarity, guest checkout and valid pickup slots remove the main reasons to leave checkout.",
+   "segment": "Online pickup customers",
+   "metric": "K-001",
+   "impact": "high",
+   "confidence": "medium",
+   "effort": "medium",
+   "business_case": {
+    "assumptions": [
+     "About 300 online orders a month, average $28 (owner estimate)",
+     "Square Online supports guest checkout and slots"
+    ],
+    "estimate": null,
+    "cost": "~3 days configuration"
+   },
+   "phase": 1,
+   "depends_on": [],
+   "status": "approved"
+  }
+ ]
+}

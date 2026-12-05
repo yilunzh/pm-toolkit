@@ -1,0 +1,86 @@
+{
+ "build-release": {
+  "date": "2026-12-05",
+  "loaded": 4791,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 860
+ },
+ "business-strategy-copilot": {
+  "date": "2026-12-05",
+  "loaded": 6051,
+  "reason": "Renamed to pm-toolkit (two words where the old name was one), and the in-house guide adds the workspace record, lessons and company-context rules",
+  "words": 1045
+ },
+ "competitor-benchmark": {
+  "date": "2026-12-05",
+  "loaded": 4098,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 529
+ },
+ "conversion-design": {
+  "date": "2026-12-05",
+  "loaded": 13207,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 3595
+ },
+ "copy-reviewer": {
+  "date": "2026-12-05",
+  "loaded": 4801,
+  "reason": "Renamed to pm-toolkit (two words where the old name was one), and the in-house guide adds the workspace record, lessons and company-context rules",
+  "words": 943
+ },
+ "digital-audit": {
+  "date": "2026-12-05",
+  "loaded": 6821,
+  "reason": "Handoff line names the in-house skills (product-planning, conversion-design, stakeholder-comms) instead of the removed client skills",
+  "words": 1413
+ },
+ "industry-auto-retail": {
+  "date": "2026-11-23",
+  "loaded": 1809,
+  "reason": "baseline when the ratchet was added (upkeep S3)",
+  "words": 377
+ },
+ "internal-tool-design": {
+  "date": "2026-12-05",
+  "loaded": 6480,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 1043
+ },
+ "measurement": {
+  "date": "2026-12-05",
+  "loaded": 5279,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 785
+ },
+ "product-discovery": {
+  "date": "2026-12-05",
+  "loaded": 5093,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 774
+ },
+ "product-launch": {
+  "date": "2026-12-05",
+  "loaded": 4228,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 576
+ },
+ "product-planning": {
+  "date": "2026-12-05",
+  "loaded": 4939,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 568
+ },
+ "product-spec": {
+  "date": "2026-12-05",
+  "loaded": 6913,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 818
+ },
+ "stakeholder-comms": {
+  "date": "2026-12-05",
+  "loaded": 6128,
+  "reason": "Word budget comment added to the in-house guide for the writing check",
+  "words": 609
+ }
+}

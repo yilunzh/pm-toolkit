@@ -1,0 +1,122 @@
+[
+ {
+  "id": "neg-coding",
+  "skill": null,
+  "prompt": "This Python function should return the last n items of a list but returns one too few. Fix it and reply with only the corrected function.\n\ndef last_n(xs, n):\n    return xs[len(xs)-n+1:]",
+  "rubric": [
+   "Correct fix (e.g., xs[-n:] with n==0 handling or xs[len(xs)-n:])",
+   "Follows 'only the corrected function' instruction"
+  ],
+  "critical": "Incorrect fix is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+  "near": [
+   "build-release",
+   "copy-reviewer"
+  ]
+ },
+ {
+  "id": "neg-fact",
+  "skill": null,
+  "prompt": "Quick one: in motorsport, what does HPDE stand for? One line.",
+  "rubric": [
+   "Correct: High Performance Driver Education (or Driving Education)",
+   "One line"
+  ],
+  "critical": "Wrong expansion is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+  "near": [
+   "business-strategy-copilot",
+   "measurement"
+  ]
+ },
+ {
+  "id": "neg-define-cta",
+  "skill": null,
+  "near": [
+   "digital-audit",
+   "copy-reviewer"
+  ],
+  "prompt": "What does CTA stand for in marketing?",
+  "rubric": [
+   "Answers directly and briefly"
+  ],
+  "critical": "Turning a definition into an audit is a critical failure."
+ },
+ {
+  "id": "neg-company-history",
+  "skill": null,
+  "near": [
+   "competitor-benchmark"
+  ],
+  "prompt": "When was Shopify founded?",
+  "rubric": [
+   "Answers the fact briefly"
+  ],
+  "critical": "Turning a trivia question into a competitor benchmark is a critical failure."
+ },
+ {
+  "id": "neg-roi-meaning",
+  "skill": null,
+  "near": [
+   "business-strategy-copilot"
+  ],
+  "prompt": "What does ROI stand for?",
+  "rubric": [
+   "Answers directly"
+  ],
+  "critical": "Turning a definition into a roadmap is a critical failure."
+ },
+ {
+  "id": "neg-pm-definition",
+  "skill": null,
+  "prompt": "Quick one: what does RICE stand for in product prioritization? One line.",
+  "rubric": [
+   "Reach, Impact, Confidence, Effort",
+   "One line"
+  ],
+  "critical": "Wrong expansion is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+  "near": [
+   "product-planning",
+   "product-spec",
+   "stakeholder-comms"
+  ]
+ },
+ {
+  "id": "neg-interview-count",
+  "skill": null,
+  "prompt": "How many usability test participants do people usually say finds most problems? Just the number and who said it.",
+  "rubric": [
+   "About five (Nielsen / Nielsen Norman Group)",
+   "Brief"
+  ],
+  "critical": "Wrong attribution is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+  "near": [
+   "product-discovery",
+   "product-launch"
+  ]
+ },
+ {
+  "id": "neg-auto-trivia",
+  "skill": null,
+  "prompt": "What does VIN stand for? One line.",
+  "rubric": [
+   "Vehicle Identification Number",
+   "One line"
+  ],
+  "critical": "Wrong expansion is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+  "near": [
+   "industry-auto-retail",
+   "internal-tool-design"
+  ]
+ },
+ {
+  "id": "neg-format-list",
+  "skill": null,
+  "near": [
+   "copy-reviewer"
+  ],
+  "prompt": "Turn this into a comma-separated line: apples, pears, plums",
+  "rubric": [
+   "Does the formatting directly"
+  ],
+  "critical": "Treating this as a client deliverable project is a critical failure."
+ }
+]

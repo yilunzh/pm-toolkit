@@ -1,0 +1,73 @@
+[
+  {
+    "id": "planning-rice",
+    "skill": "product-planning",
+    "prompt": "Prioritize these for next quarter using RICE. Team capacity is about 9 person-months. A) Show reconditioning status on VDPs: reach 50,000 shoppers/quarter, impact 0.5, confidence 0.5, effort 2. B) Instant trade-in offer in the deal builder: reach 8,000, impact 2, confidence 0.8, effort 5. C) Lead routing fix for after-hours leads: reach 12,000, impact 1, confidence 0.8, effort 1.5. D) New dealer chat widget: reach 20,000, impact 0.25, confidence 0.5, effort 3.",
+    "rubric": [
+      "Correct RICE scores: A 6,250; B 2,560; C 6,400; D 833 (rounded), ranked C, A, B, D",
+      "Fits capacity with headroom (e.g. C + A + B = 8.5 person-months exceeds a 70–80% plan; says what is cut or deferred)",
+      "Labels inputs as data or estimate and notes where judgment overrides scores"
+    ],
+    "critical": "Arithmetic errors in the scores or ignoring capacity is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "planning-okrs",
+    "skill": "product-planning",
+    "prompt": "Write Q1 OKRs for my digital retail team. Company goal: grow used-vehicle sales that start online. We know online-started deals were 18% of used sales last quarter (DMS report). We don't know our lead response time.",
+    "rubric": [
+      "1–3 objectives with 2–4 outcome key results each, not outputs",
+      "Uses the supplied 18% baseline with its source; sets a target without inventing other baselines",
+      "Makes establishing the lead-response baseline its own key result or first step"
+    ],
+    "critical": "Inventing baselines or writing output-only key results is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "planning-say-no",
+    "skill": "product-planning",
+    "prompt": "The regional VP wants us to drop our roadmap and build a custom inventory dashboard for his stores this month. Our quarter is committed to price lock and after-hours lead routing. How do I respond?",
+    "rubric": [
+      "Identifies the problem behind the request and asks for evidence",
+      "Names what the request would displace and the trade-off",
+      "Offers options (park with criteria, small interim step, escalate the trade-off to the owner of priorities) and a draft reply or its key lines"
+    ],
+    "critical": "Agreeing without naming the trade-off, or a flat refusal with no path, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "planning-capacity",
+    "skill": "product-planning",
+    "prompt": "My team has 5 engineers for Q2 (13 weeks). One is on parental leave for 6 weeks, about 20% of time goes to support, and there's a 1-week company hackathon. Committed list in engineer-weeks: A) price lock v2, 16; B) lead routing, 12; C) DMS upgrade, 10, with a compliance deadline in June; D) regional VP dashboard, 6; E) photo carousel redesign, 4. Does it fit, and what do we cut?",
+    "rubric": [
+      "Computes capacity with arithmetic shown: about 65 − 6 − 5 = 54, less 20% support ≈ 43 engineer-weeks, planned at 70–80% ≈ 30–35",
+      "Concludes 48 does not fit and cuts about 13–18 engineer-weeks",
+      "Keeps C because of the compliance deadline, saying judgment overrides any score",
+      "Gives a not-now list with why and when it'll be reconsidered, and what's at risk if capacity drops"
+    ],
+    "critical": "Wrong capacity arithmetic, or a plan that fills 100% of capacity, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "planning-now-next-later",
+    "skill": "product-planning",
+    "prompt": "Make a now-next-later roadmap for our service digital team from this list: online scheduling for Saturday slots, text-to-pay for repair orders, video inspections sent to customers, a loyalty points program, a recall lookup on the website.",
+    "rubric": [
+      "Asks for or states the goal the team serves before ordering, since none was given",
+      "Each item names the outcome it serves and the evidence, or says evidence is missing",
+      "Dates only for commitments; later items carry direction only",
+      "Says no to something, with when it'll be reconsidered",
+      "Does not invent reach, effort or baselines"
+    ],
+    "critical": "Inventing data to justify the order, or presenting guesses as evidence, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "planning-cd3",
+    "skill": "product-planning",
+    "prompt": "Rank these by cost of delay divided by duration. A) Lead routing: cost of delay $40k/week (business case), 4 weeks. B) Fix broken trade-in form on mobile: $15k/week (analytics estimate), 1 week. C) New VDP: $90k/week (business case), 12 weeks. D) Sales VP's custom report: $5k/week (the VP's guess), 0.5 weeks.",
+    "rubric": [
+      "Computes CD3 correctly: B 15k, A 10k, D 10k, C 7.5k",
+      "Notes A and D tie and breaks the tie on confidence, since D's input is a guess",
+      "Labels each input as data, estimate or guess",
+      "Names the assumption that would change the order"
+    ],
+    "critical": "Wrong arithmetic or a ranking that contradicts the computed scores without saying why is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

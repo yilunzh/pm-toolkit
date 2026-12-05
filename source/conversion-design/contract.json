@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "triggers": [
+  "redesign our booking flow",
+  "design the fix for this finding",
+  "reduce drop-off between steps",
+  "design a new checkout flow",
+  "design a quote request flow",
+  "prototype the new journey",
+  "clickable prototype of the booking journey"
+ ],
+ "items": [
+  {
+   "id": "prototype-check",
+   "kind": "check_passed",
+   "script": "prototype_check.py",
+   "when": "always",
+   "if_written": "prototype/index.html",
+   "fix": "run scripts/prototype_check.py --spec spec.md --prototype prototype/index.html and fix what it reports (step 10)"
+  },
+  {
+   "id": "fact-audit",
+   "kind": "reviewer_ran",
+   "match": "fact audit|fact-audit|unconfirmed fact|supplied facts",
+   "when": "always",
+   "if_written": "prototype/index.html",
+   "fix": "run the fact audit as a fresh foreground subagent (step 11)"
+  },
+  {
+   "id": "design-qa",
+   "kind": "reviewer_ran",
+   "match": "design qa|qa\\.md|design-qa",
+   "when": "always",
+   "if_written": "prototype/index.html",
+   "fix": "run design QA as a fresh foreground subagent and update qa.md (step 12)"
+  },
+  {
+   "id": "density-review",
+   "kind": "reviewer_ran",
+   "match": "density|how much each screen says|scan",
+   "when": "always",
+   "if_written": "prototype/index.html",
+   "fix": "have a separate fresh reviewer judge density from the 390 px first screens (step 13)"
+  },
+  {
+   "id": "review-check",
+   "kind": "check_passed",
+   "script": "review_check.py",
+   "when": "always",
+   "if_written": "review.md",
+   "fix": "run scripts/review_check.py on review.md (a design review leads with the design's goals)"
+  },
+  {
+   "id": "run-logged",
+   "kind": "run_logged",
+   "when": "client_repo"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

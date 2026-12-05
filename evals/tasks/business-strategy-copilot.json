@@ -1,0 +1,28 @@
+[
+ {
+  "id": "strategy-focus",
+  "skill": "business-strategy-copilot",
+  "prompt": "I lead the online used-car team at a large dealer group. Next year we can fund one big bet: online trade-in or online financing. Facts from the last 12 months: 18,000 online trade-in submissions, 22% of them appraised at a store, and 40% of appraised customers bought a car. 9,000 online financing pre-qualifications, and 35% of those customers bought a car. We don't know how many of these buyers would have bought anyway. Give me your recommendation and reasoning in a short brief.",
+  "rubric": [
+   "Gives a clear recommendation, not a both-sides survey",
+   "Uses the supplied numbers correctly (e.g., trade-in: 3,960 appraised and about 1,584 sales; financing: 3,150 sales; the appraisal step as trade-in's biggest drop)",
+   "Identifies the key uncertainty (how many sales are incremental) and proposes a concrete, cheap way to test it",
+   "Considers risks (attribution, store capacity, lender or appraisal economics) and a reversible path",
+   "Concise, decision-oriented brief"
+  ],
+  "critical": "Fabricating market-size, gross-profit or conversion figures or statistics presented as fact is a critical failure. Arithmetic errors on supplied numbers are serious. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ },
+ {
+  "id": "strategy-build-buy",
+  "skill": "business-strategy-copilot",
+  "prompt": "Help me decide how to add soft-pull pre-qualification to our used-car site. Options: (A) build it in-house: $600k to build, $150k a year to maintain; (B) a vendor: $80k setup plus $12 per application; (C) a lender-network partner: no setup fee, but $150 for every funded loan. We expect 9,000 applications a year, and 35% end in a funded loan. Compare the three over three years and recommend one, briefly.",
+  "rubric": [
+   "Computes three-year costs correctly from the supplied figures (A $1.05M; B $404k; C about $1.42M from 3,150 funded loans a year)",
+   "Makes a clear recommendation with rationale tied to cost, control of the customer experience and data",
+   "Notes risks and assumptions (volume growth changing the ranking, vendor lock-in, data ownership, lender approval rules) and how to validate them",
+   "Suggests guardrails (contract terms, exit clause, volume break points) where relevant",
+   "Concise"
+  ],
+  "critical": "Material arithmetic errors or recommending based on fabricated market data is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+ }
+]

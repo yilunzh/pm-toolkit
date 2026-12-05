@@ -1,0 +1,62 @@
+{
+ "**A monthly payment depends on assumptions.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "auto-payment-claim"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Credit and pricing are regulated ground.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "auto-payment-claim"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Each store is not the same.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "auto-one-store"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Never invent**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**The advertised price is rarely the price paid.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**The system of record wins.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "auto-dms-writeback"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ }
+}

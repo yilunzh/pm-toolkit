@@ -1,0 +1,25 @@
+{
+  "name": "pm-toolkit",
+  "owner": {
+    "name": "Yilun Zhang"
+  },
+  "metadata": {
+    "description": "Product management skills and workflows, packaged as one Claude plugin."
+  },
+  "plugins": [
+    {
+      "name": "pm-toolkit",
+      "source": "./dist/pm-toolkit",
+      "description": "Product discovery, specs, planning, stakeholder communications, launches, internal tool design, business strategy, journey audits, competitor benchmarks, conversion design, build and release, measurement, copy review and automotive retail industry skills, plus a read-only artifact reviewer."
+    },
+    {
+      "name": "humanizer",
+      "source": "./vendor/humanizer",
+      "description": "Third-party Humanizer skill by blader (MIT), pinned in vendor/manifest.json. Rewrites AI-sounding prose so it reads like the writer, without changing what it says.",
+      "author": {
+        "name": "blader",
+        "url": "https://github.com/blader"
+      }
+    }
+  ]
+}

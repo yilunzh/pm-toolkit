@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bundle
+.dist-build/
+.dist-previous/
+
+eval-results/
+
+# Generated per build; published by .github/workflows/release.yml and the CI artifact, never committed.
+/PM_Toolkit_Claude_Skills.zip
+/adaptation.diff

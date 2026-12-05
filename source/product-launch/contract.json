@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "triggers": [
+  "plan the rollout to our stores",
+  "are we ready to launch",
+  "write the pilot plan",
+  "get staff to actually use this tool",
+  "launch checklist",
+  "post-launch review",
+  "rollout waves"
+ ],
+ "items": [
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

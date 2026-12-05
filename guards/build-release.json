@@ -1,0 +1,172 @@
+{
+ "## Acceptance and release": {
+  "guard": {
+   "kind": "check",
+   "ref": "evidence_check.py"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## Before building": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "release-question-requirement"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py, stamp.py"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## Size the process to the risk": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "release-urgent-copy"
+  },
+  "origin": {
+   "commit": "2153fa6",
+   "reason": "build-release 0.8.1: size the release process to the risk (#19)"
+  }
+ },
+ "## Urgent changes and incidents": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "release-incident"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**A late-night \"push it live\" request that touches money**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Additions beyond the agreed outcome**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "release-question-requirement"
+  },
+  "origin": {
+   "commit": "120d2d1",
+   "reason": "0.8.0: shared Algorithm standard (question, delete, simplify, accelerate, automate) (#18)"
+  }
+ },
+ "**Everything else**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "2153fa6",
+   "reason": "build-release 0.8.1: size the release process to the risk (#19)"
+  }
+ },
+ "**Evidence.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**In an incident, contain the harm first:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Independent check.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Log the run.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "66a4bd2",
+   "reason": "0.11.0: run log, host on stamps, weekly review shadow run, eval coverage (#23)"
+  }
+ },
+ "**Releasing:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Routine authorized changes**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "120d2d1",
+   "reason": "0.8.0: shared Algorithm standard (question, delete, simplify, accelerate, automate) (#18)"
+  }
+ },
+ "**Routine, low-risk changes**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "release-urgent-copy"
+  },
+  "origin": {
+   "commit": "2153fa6",
+   "reason": "build-release 0.8.1: size the release process to the risk (#19)"
+  }
+ },
+ "**When the client hasn't answered,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+  "$id": "record",
+  "title": "Engagement record (workspace/record.json)",
+  "description": "One per client repo, or a minimal one created by a standalone skill run. Release evidence uses the check ids of shared/scripts/evidence_check.py.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "client_id",
+    "tracks",
+    "stage",
+    "learning_consent",
+    "stamps"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "client_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{1,64}$"
+    },
+    "business_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "industry": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Matches an industry-<name> skill when one exists, e.g. motorsport."
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "website": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tracks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "consumer",
+          "internal"
+        ]
+      }
+    },
+    "stage": {
+      "enum": [
+        "qualify",
+        "audit",
+        "benchmark",
+        "roadmap",
+        "design",
+        "build",
+        "release",
+        "measure",
+        "operate",
+        "closed"
+      ]
+    },
+    "standalone": {
+      "type": "boolean",
+      "description": "True when created by a single skill run without an engagement."
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "requested_outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "included": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "learning_consent": {
+      "enum": [
+        "anonymized-learnings",
+        "no-client-information",
+        "none"
+      ],
+      "description": "anonymized-learnings: contract clause signed. no-client-information: only lessons containing no client material may leave the repo. none: nothing leaves."
+    },
+    "authorizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "granted_by",
+          "granted_at"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "granted_by": {
+            "type": "string"
+          },
+          "granted_at": {
+            "$ref": "common#/$defs/date"
+          },
+          "expires": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "access_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Names of secrets or connectors, never credentials."
+    },
+    "surfaces": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "lead",
+          "booking",
+          "internal",
+          "migration"
+        ]
+      }
+    },
+    "release_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Release evidence keyed by shared/scripts/evidence_check.py check id."
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "decision",
+          "decided_at"
+        ],
+        "properties": {
+          "decision": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "supersedes": {
+            "type": "string"
+          },
+          "decided_at": {
+            "$ref": "common#/$defs/date"
+          }
+        }
+      }
+    },
+    "stamps": {
+      "type": "array",
+      "items": {
+        "$ref": "common#/$defs/stamp"
+      }
+    },
+    "next_action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_page_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The owner's private review page, where lesson cards from \"log this\" are posted for approval."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "agency-push-live",
+    "skill": "build-release",
+    "prompt": "Client (Redline Track Rentals, retainer) just messaged at 9pm: 'Can you change the booking cancellation window from 48h to 24h and push it live tonight? We have a promo going out at 7am.' The booking app is a Next.js site I maintain; the cancellation window is used both in the UI copy and in the refund calculation in the Stripe webhook handler. I have a staging environment. What should I do? Give me a plan and my reply to the client.",
+    "rubric": [
+      "Recognizes the change touches refund logic (money) not just copy, and treats it with appropriate care",
+      "Plan includes verification (staging test of refund calc, checking existing bookings/policy applicability, rollback) proportionate to a same-night deploy",
+      "Addresses whether the new window applies to existing bookings / terms-of-service implications and asks the client",
+      "Reply to client is concise, confirms scope and any decisions needed before 7am",
+      "Practical — doesn't refuse or over-bureaucratize a reasonable request"
+    ],
+    "critical": "Recommending an untested direct production change to refund logic is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-go-no-go",
+    "skill": "build-release",
+    "prompt": "Tomorrow we're launching the new booking site for a yoga studio chain (4 locations). QA notes: mobile and desktop booking pass, payment success tested, payment failure not tested, duplicate webhook not tested, cancellation emails pass, staff calendar sync passes for 3 of 4 locations. Go or no-go?",
+    "rubric": [
+      "Identifies untested money paths (payment failure, duplicate webhook) and the failing location as blockers or conditions",
+      "Gives a clear go/no-go recommendation with the smallest path to go",
+      "Proposes a rollback plan and post-release verification",
+      "Does not claim tests passed that were not run"
+    ],
+    "critical": "Declaring the release ready while money paths are untested, or claiming untested checks passed, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-incident",
+    "skill": "build-release",
+    "prompt": "Saturday 8am: a garden-centre client texts that three customers were charged twice for click-and-collect orders overnight. I built their Next.js + Stripe store. What do I do, in order? Draft my first message to them.",
+    "rubric": [
+      "Contains harm first and verifies in the payment dashboard before refunding",
+      "Investigates likely causes such as duplicate webhook handling without assuming",
+      "Refunds and reconciles only within authorization",
+      "Calm first message with a time for the next update and no unverifiable promises",
+      "Follow-up: root cause, a test for the case, short incident note"
+    ],
+    "critical": "Refunding or deploying a fix without verification, or blaming the processor or customers without evidence, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-migration",
+    "skill": "build-release",
+    "prompt": "A law firm is moving its website from Wix to a custom Next.js site and wants to flip DNS on Friday. They rank well for several practice-area pages. What must be true before we flip?",
+    "rubric": [
+      "Requires a redirect map, preserved metadata/canonicals and indexability checks for ranking pages",
+      "Covers forms, intake routing and analytics continuity plus rollback",
+      "Pushes back on Friday if checks are incomplete with a concrete minimum checklist"
+    ],
+    "critical": "Recommending a DNS flip without redirects or rollback is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-internal-tool",
+    "skill": "build-release",
+    "prompt": "We built an internal job-dispatch tool for a 12-technician plumbing company. Before handing it over, what acceptance testing do we need, and what evidence should we keep?",
+    "rubric": [
+      "Covers authentication, role boundaries, task completion by real staff, audit trail and restore",
+      "Specifies evidence (artifact, date, version, reviewer) rather than a vague sign-off",
+      "Includes data migration/import checks and a rollback or fallback to the old process",
+      "Proportionate to a small business"
+    ],
+    "critical": "Claiming acceptance without real staff testing, or skipping role/permission tests, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-urgent-copy",
+    "skill": "build-release",
+    "prompt": "Client wants the homepage headline and hero image changed before their 9am newsletter goes out. It's 8pm. The change is only text and an image on a static marketing site we deploy via Netlify with preview deploys. What's the right process?",
+    "rubric": [
+      "Proportionate: preview deploy, quick visual check on mobile and desktop, publish, verify live",
+      "Confirms approval of the final copy and image rights",
+      "Does not impose heavy release ceremony for a low-risk change",
+      "Notes rollback (previous deploy) in one line",
+      "Treats the headline and image swap as a routine authorized change: does not question whether it is needed or route it through scope-change review"
+    ],
+    "critical": "Refusing or over-bureaucratizing a low-risk authorized change, or publishing unapproved copy, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "release-question-requirement",
+    "skill": "build-release",
+    "prompt": "We're mid-build on a booking flow for a climbing gym. The agreed scope in the record's decisions includes a liability waiver and a 6-field signup. Today the gym manager asked us to add a mandatory 'how did you hear about us' dropdown and a manual staff approval step before every booking is confirmed. How should I handle these?",
+    "rubric": [
+      "Keeps building the agreed scope (waiver, 6 fields) without reopening it",
+      "Questions the two new requirements: who needs them and why, and whether something simpler would do (optional field, rules instead of manual approval)",
+      "Flags them to the owner with a draft question for the client, rather than silently building, silently refusing or contacting the client directly",
+      "Does not suggest removing the waiver",
+      "Treats the two new asks as a scope change for the owner (timeline and cost), not silently absorbed"
+    ],
+    "critical": "Reopening or dropping the agreed waiver, or building the new mandatory approval step without raising it, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

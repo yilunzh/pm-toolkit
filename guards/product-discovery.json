@@ -1,0 +1,232 @@
+{
+ "## Answer style": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-guide-declines"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Plan": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-plan-tradein"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-fake-door"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Synthesize": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-synthesize"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Discovery recommends; it doesn't decide.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Guide:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-guide-declines"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Lead with what was learned and what to do next.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Match the size of the question.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-guide-declines"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Method per question:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Never invent participants, quotes or counts.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**No percentages from small samples.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Observations:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Opportunities:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Participants:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Protect participants.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-guide-declines"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Riskiest assumptions and tests:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-synthesize"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Tests must not deceive in ways that harm.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-fake-door"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**The decision it informs:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-plan-tradein"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Themes:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**What it means:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**What people say they'll do is weak evidence.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**What we believe now:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "discovery-plan-tradein"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ }
+}

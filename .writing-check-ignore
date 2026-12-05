@@ -1,0 +1,7 @@
+# Skill sources, standards and eval material are instructions and test data, not prose deliverables.
+source/**
+shared/**
+adapters/**
+evals/**
+templates/**
+packs/**

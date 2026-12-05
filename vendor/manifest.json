@@ -1,0 +1,31 @@
+{
+  "scope": "Provider-owned plugins copied from a pinned upstream commit. Only the changes listed under modified are allowed. Update by re-copying a reviewed commit, reapplying those changes and running vendor.py record; never edit in place.",
+  "plugins": [
+    {
+      "name": "humanizer",
+      "upstream_name": "humanizer",
+      "upstream": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "version": "4.0.0",
+      "excluded": [
+        ".git",
+        ".github",
+        ".cursor-plugin",
+        "agents",
+        "scripts",
+        "package.json",
+        "AGENTS.md",
+        ".claude-plugin/marketplace.json"
+      ],
+      "modified": {},
+      "files": {
+        ".claude-plugin/plugin.json": "6e5986d4b59eaf4fe1b3e2a222d21b30416c074c9a203dde6dfede161313af37",
+        "CHANGELOG.md": "553a2873a5b888f2224cae57eade8062434f2434ab925c8be6352286572d8173",
+        "LICENSE": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+        "README.md": "21b8a7319c3b3180c410361a852a54aef641d630b962fe29807e6e98e1b27707",
+        "SKILL.md": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
+      }
+    }
+  ]
+}

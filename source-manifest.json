@@ -1,0 +1,494 @@
+{
+  "snapshot_date": "2026-09-26",
+  "scope": "Canonical shared sources; host-specific instructions are in adapters/. Evidence stays with the current task or authorized project.",
+  "skills": [
+    {
+      "name": "build-release",
+      "source_status": "new in 0.5.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/schemas",
+        "shared/scripts",
+        "shared/evidence-rules.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/writing-standard.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "449354ab6e3c029a64c0a9faabcf8af580c835528f14e16c29d731ed7144f987",
+        "SKILL.md": "3c39fb93ee2048a7424adad6cccca9952a13477be4903aff17f277bea0a11959",
+        "contract.json": "b7bcfc6cb6eff7069af57d7eca8735db54f72a2a31b8476d6380b6f5e69f67cc",
+        "references/engineering-release.md": "2d0482992526887dbcc6238fceb3fb230388c89512847fc364ed46c87cd996d5"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/schemas/benchmark.schema.json": "c397ef35e548984cc3492aacd7a2362dab905a74b14cbf208cfaafe41b306641",
+        "shared/schemas/common.schema.json": "3239cf57e6c81bc2e4802cc7bffd96dca1ea709edba9111a21131770f8991896",
+        "shared/schemas/findings.schema.json": "ae6429eb4bcebeaa594de14d481e41dd5d59e7cbd4407f93f473c1c855e4c337",
+        "shared/schemas/kpi-tree.schema.json": "934d4984e251b8f91bdffc6c9299e8b5e4700e61957562d556d9ff9b1bd24972",
+        "shared/schemas/opportunities.schema.json": "236741f0913300f8128ba3736e7b624f0428887f48740d7269b26be5692e0b7e",
+        "shared/schemas/record.schema.json": "f5afd57a6d2644772da4217340607b5241f4db660039de3dbac975634cd1952b",
+        "shared/schemas/results.schema.json": "f05394620b1a668d11641b564aad7f45d72e426026f26ca0e1195aed54d8f449",
+        "shared/schemas/vendors.schema.json": "b0b61480b3b3982aa182ba4352df54f19210b649de1424249a15dfdc58771b22",
+        "shared/scripts/capture.py": "3b105a84b8a7cc868351b8f8b7c1b1957be270beff001184cba8496c5e42a21b",
+        "shared/scripts/evidence_check.py": "9633866a88a2227b184fcc235a8ae84664eb4a9e1294c9edb583817743bf1244",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/log_run.py": "6f25d65cafc6548406af4bd33048a0c4659b1b4a3e9b4950d79917cd20c9b9a6",
+        "shared/scripts/report_check.py": "50c891c46c72a15288bf4dc49af75f9f6a83dcb1b5dd9b355e4f7ae66e6f48c6",
+        "shared/scripts/stamp.py": "4cf86f1891ae0017abea2391c27310f7f926c5a0b77a46b0fab7cbecbb03c939",
+        "shared/scripts/validate_artifacts.py": "b285f3cc0a9d1104e1fbf572775f82337007aaf6cad9bb7c2c5343521dd1d57a",
+        "shared/scripts/version_check.py": "69f8f19901a2aeb277fd2d86f163b65933ff1b1cefdfa2f902d111b7c308c07d",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "business-strategy-copilot",
+      "source_status": "active_path",
+      "metadata_status": "not_declared",
+      "export_group": "main",
+      "files": {
+        "CHANGELOG.md": "61fa5a9ea5d36dd9610ead44ee27ea56a7efd0ae20bebb8f49de2c55368b4717",
+        "SKILL.md": "d06d7122c27935e7d70fd78521b546eba71214377da3ac86483967dd76cc4e92",
+        "agents/openai.yaml": "b76927d3ced4ef8629eadf96940be3fe3187b32db3573beed0b0748db22faba4",
+        "assets/icon.svg": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+        "contract.json": "d44ecefeedfb612a756eba7f888c9e8d9a231684d6d35a88d387648e4d9a7590",
+        "references/deliverables.md": "a8ae8e3a318defca28d6e1f4963a5718b585a14fe1e6c4efc2d374bd785e51b9",
+        "references/research-and-reasoning.md": "1268c874b1d76865b85deb0978f0514220a312eb240f2a4bcca9dff9ee295dfc",
+        "references/review-rubric.md": "c40d9ab5b0b6a51469ed35d1e6bb619eedc635b59572821821a90fcf2320082e",
+        "references/working-preferences.md": "ccc2c9199fb137d6b597f1008b93b9c9d5a2f05e79c290859453476cbe350e49"
+      },
+      "includes": [
+        "shared/writing-standard.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py",
+        "shared/interview.md"
+      ],
+      "include_files": {
+        "shared/interview.md": "c5b0a6ed4498ca671855ab78623220a6582a6ff0597f3f1a569ada9b71a43962",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "competitor-benchmark",
+      "source_status": "new in 0.6.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/schemas",
+        "shared/scripts",
+        "shared/evidence-rules.md",
+        "shared/competitor-research.md",
+        "shared/design-principles.md",
+        "shared/in-house.md",
+        "shared/writing-standard.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "0450cd7e04403f66200a90a68a8aaa806602fcef33693cfe53963e9623aafc27",
+        "SKILL.md": "2282402c65a95bebf6bf6ca822a190d8d4bf08a8410a5cbde82b23f25ff6a278",
+        "contract.json": "7fb0b1d755841347953145f92f70112b99a4aeebd3f2440a09d669f781955b71",
+        "references/method.md": "ea9da990c4a3c2264375310ecc3d17e2df4e70c304bf0d9d33cd5f6c10c4ce05"
+      },
+      "include_files": {
+        "shared/competitor-research.md": "92df30b6bd37db9b69c10924a02ac6de0b153d532fb919335071c7160fcf95f5",
+        "shared/design-principles.md": "3b395870c05433670a44432abcb0dd46e58a6457c6f0652a3ddd46311329e3fd",
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/schemas/benchmark.schema.json": "c397ef35e548984cc3492aacd7a2362dab905a74b14cbf208cfaafe41b306641",
+        "shared/schemas/common.schema.json": "3239cf57e6c81bc2e4802cc7bffd96dca1ea709edba9111a21131770f8991896",
+        "shared/schemas/findings.schema.json": "ae6429eb4bcebeaa594de14d481e41dd5d59e7cbd4407f93f473c1c855e4c337",
+        "shared/schemas/kpi-tree.schema.json": "934d4984e251b8f91bdffc6c9299e8b5e4700e61957562d556d9ff9b1bd24972",
+        "shared/schemas/opportunities.schema.json": "236741f0913300f8128ba3736e7b624f0428887f48740d7269b26be5692e0b7e",
+        "shared/schemas/record.schema.json": "f5afd57a6d2644772da4217340607b5241f4db660039de3dbac975634cd1952b",
+        "shared/schemas/results.schema.json": "f05394620b1a668d11641b564aad7f45d72e426026f26ca0e1195aed54d8f449",
+        "shared/schemas/vendors.schema.json": "b0b61480b3b3982aa182ba4352df54f19210b649de1424249a15dfdc58771b22",
+        "shared/scripts/capture.py": "3b105a84b8a7cc868351b8f8b7c1b1957be270beff001184cba8496c5e42a21b",
+        "shared/scripts/evidence_check.py": "9633866a88a2227b184fcc235a8ae84664eb4a9e1294c9edb583817743bf1244",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/log_run.py": "6f25d65cafc6548406af4bd33048a0c4659b1b4a3e9b4950d79917cd20c9b9a6",
+        "shared/scripts/report_check.py": "50c891c46c72a15288bf4dc49af75f9f6a83dcb1b5dd9b355e4f7ae66e6f48c6",
+        "shared/scripts/stamp.py": "4cf86f1891ae0017abea2391c27310f7f926c5a0b77a46b0fab7cbecbb03c939",
+        "shared/scripts/validate_artifacts.py": "b285f3cc0a9d1104e1fbf572775f82337007aaf6cad9bb7c2c5343521dd1d57a",
+        "shared/scripts/version_check.py": "69f8f19901a2aeb277fd2d86f163b65933ff1b1cefdfa2f902d111b7c308c07d",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "conversion-design",
+      "source_status": "new in 0.9.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/schemas",
+        "shared/scripts",
+        "shared/evidence-rules.md",
+        "shared/design-principles.md",
+        "shared/the-algorithm.md",
+        "shared/competitor-research.md",
+        "packs/patterns/high-consideration.md",
+        "shared/writing-standard.md",
+        "shared/in-house.md",
+        "shared/interview.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "050ac4c3cf64787f23e09b107b3e5c34edfea882a75378fd45921b0aca8b62c9",
+        "SKILL.md": "e4e9d48020477c3933308fc5fe8e9b55397ed64058bab294e8b6fc4e6c88ece9",
+        "contract.json": "a9e9373373ea88f839920fba0733a269006e8a8a671e87ccd6a8c97ce9a99968",
+        "references/prototype.md": "310804ae62bb2a26a7fb5c23995b580628241907af51d633987f550ea4412a7b",
+        "references/spec-template.md": "7695a2cca22c2cb1d0c87ad1da545b085b4434c1479b8d0c9d30a212a57d9b3a",
+        "references/voice.md": "e81ddb310b3ef987c489569fdf780c54eadc6f4060243f0cfe9d3c5c825aaca8",
+        "scripts/prototype_check.py": "288864982614ab6621d3301789dd5b4fe0f34c5a28498653f06895ceb3dc139b",
+        "scripts/review_check.py": "7a8f972b98ad79fc1d98f1449aba3c68a99f94864a5e909b68b32d8bdd6bf40b",
+        "scripts/test_prototype_check.py": "eb1a8614d90c00b757d4aa69f48383754b9ff8e309b7d80543b11ae4a62eeb66",
+        "scripts/test_review_check.py": "502dff1dd2a8d4c9601901b9632759266617d03ec55b4fc45d910e044fb0c289"
+      },
+      "include_files": {
+        "packs/patterns/high-consideration.md": "84bc9245e7298731839db5ec31265a352fd266dc47d6a123ef75797ebcf5a48b",
+        "shared/competitor-research.md": "92df30b6bd37db9b69c10924a02ac6de0b153d532fb919335071c7160fcf95f5",
+        "shared/design-principles.md": "3b395870c05433670a44432abcb0dd46e58a6457c6f0652a3ddd46311329e3fd",
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/interview.md": "c5b0a6ed4498ca671855ab78623220a6582a6ff0597f3f1a569ada9b71a43962",
+        "shared/schemas/benchmark.schema.json": "c397ef35e548984cc3492aacd7a2362dab905a74b14cbf208cfaafe41b306641",
+        "shared/schemas/common.schema.json": "3239cf57e6c81bc2e4802cc7bffd96dca1ea709edba9111a21131770f8991896",
+        "shared/schemas/findings.schema.json": "ae6429eb4bcebeaa594de14d481e41dd5d59e7cbd4407f93f473c1c855e4c337",
+        "shared/schemas/kpi-tree.schema.json": "934d4984e251b8f91bdffc6c9299e8b5e4700e61957562d556d9ff9b1bd24972",
+        "shared/schemas/opportunities.schema.json": "236741f0913300f8128ba3736e7b624f0428887f48740d7269b26be5692e0b7e",
+        "shared/schemas/record.schema.json": "f5afd57a6d2644772da4217340607b5241f4db660039de3dbac975634cd1952b",
+        "shared/schemas/results.schema.json": "f05394620b1a668d11641b564aad7f45d72e426026f26ca0e1195aed54d8f449",
+        "shared/schemas/vendors.schema.json": "b0b61480b3b3982aa182ba4352df54f19210b649de1424249a15dfdc58771b22",
+        "shared/scripts/capture.py": "3b105a84b8a7cc868351b8f8b7c1b1957be270beff001184cba8496c5e42a21b",
+        "shared/scripts/evidence_check.py": "9633866a88a2227b184fcc235a8ae84664eb4a9e1294c9edb583817743bf1244",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/log_run.py": "6f25d65cafc6548406af4bd33048a0c4659b1b4a3e9b4950d79917cd20c9b9a6",
+        "shared/scripts/report_check.py": "50c891c46c72a15288bf4dc49af75f9f6a83dcb1b5dd9b355e4f7ae66e6f48c6",
+        "shared/scripts/stamp.py": "4cf86f1891ae0017abea2391c27310f7f926c5a0b77a46b0fab7cbecbb03c939",
+        "shared/scripts/validate_artifacts.py": "b285f3cc0a9d1104e1fbf572775f82337007aaf6cad9bb7c2c5343521dd1d57a",
+        "shared/scripts/version_check.py": "69f8f19901a2aeb277fd2d86f163b65933ff1b1cefdfa2f902d111b7c308c07d",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "copy-reviewer",
+      "source_status": "active_path",
+      "metadata_status": "not_declared",
+      "export_group": "main",
+      "files": {
+        "CHANGELOG.md": "8a778a9a4005d749a6fed7077917f9d4b152f32beb247d014f2c2002a2bf0014",
+        "SKILL.md": "14ca4c9a6d16a5909f2d09fbceaa0bafcb4d1ab374e5f943b6051cebdcb2b0ee",
+        "agents/openai.yaml": "a0c82e96fa3d3658a2ffcf9b06d0a8272147b1f8d63ce216723aad2ca7de43a5",
+        "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+        "contract.json": "f1a9604c6b5d0b072c8dea795f41cadf5fc48d906c204b120af8b993fc139f29",
+        "references/articles.md": "8c35fba575690ce354be6398c6b6a3ae67e3403ed2bcd5822d326a1b496a600b",
+        "references/emails.md": "70409545729f5fd792ceb475dabde21d169d9251de8bb1db6aa3d66a1eeddf6e",
+        "references/presentations.md": "f918c9a2990f6160ceebddb63fb59cfd76f4bd46af7983ff31e33c2b3e5d40c8",
+        "references/requirements.md": "99a30dfead10eb63ff37f0faf5c4dd705f034d89064016d7f2ef7c2ea6add05f",
+        "references/review.md": "099862b4e138b92acccfc988b4e33802e3bfbad971e2d18d02b52f14c1f47f62",
+        "references/websites.md": "f91ec430ab7e02829eb428664d3d273ac9ce2a5d9117b52bc1253a2df391c9c8"
+      },
+      "includes": [
+        "shared/writing-standard.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py"
+      ],
+      "include_files": {
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "digital-audit",
+      "source_status": "new in 0.6.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/schemas",
+        "shared/scripts",
+        "shared/evidence-rules.md",
+        "shared/competitor-research.md",
+        "shared/design-principles.md",
+        "packs/playbooks/conversion-audit.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/writing-standard.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "24421543356dfc8c098b3ad64d35f3ac5b458007cc0e74c4258b4fc226e09f73",
+        "SKILL.md": "ae261dd45e865a77d628619be317a3784a64f87da62948378eed368b45a542ef",
+        "contract.json": "e66288fb5fb152fd9377ac6e5c63af9b4639e8b6d8431ed548f0f54b95d5e7ec",
+        "references/follow-up.md": "6e1a3c8d7c68aa0a1e586db70ccf174ccbc1e1e038a58fa8153f532937a2ad75",
+        "scripts/render_check.py": "e7fe966e12f71953a2c312cf400a477fb0c9185e4c10b142b5ec2cd9f7f13faf",
+        "scripts/test_render_check.py": "f3d3ab2066fbe6158e094ad94126f3e85113940b3847620b9911fc8ed0f9f295",
+        "scripts/test_worksheet_check.py": "b7112e12c713016729417511bc902fab763a75106b5a3447a83e8eccb636cb7d",
+        "scripts/worksheet_check.py": "69b90bdff637e7929a0a44bd4cf9713ed74856e120a90895f58c51564c3b0884"
+      },
+      "include_files": {
+        "packs/playbooks/conversion-audit.md": "8908a808ae4aa592868b203986fcb1d0101a4d4fbfb1d07a21da79477587570d",
+        "shared/competitor-research.md": "92df30b6bd37db9b69c10924a02ac6de0b153d532fb919335071c7160fcf95f5",
+        "shared/design-principles.md": "3b395870c05433670a44432abcb0dd46e58a6457c6f0652a3ddd46311329e3fd",
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/schemas/benchmark.schema.json": "c397ef35e548984cc3492aacd7a2362dab905a74b14cbf208cfaafe41b306641",
+        "shared/schemas/common.schema.json": "3239cf57e6c81bc2e4802cc7bffd96dca1ea709edba9111a21131770f8991896",
+        "shared/schemas/findings.schema.json": "ae6429eb4bcebeaa594de14d481e41dd5d59e7cbd4407f93f473c1c855e4c337",
+        "shared/schemas/kpi-tree.schema.json": "934d4984e251b8f91bdffc6c9299e8b5e4700e61957562d556d9ff9b1bd24972",
+        "shared/schemas/opportunities.schema.json": "236741f0913300f8128ba3736e7b624f0428887f48740d7269b26be5692e0b7e",
+        "shared/schemas/record.schema.json": "f5afd57a6d2644772da4217340607b5241f4db660039de3dbac975634cd1952b",
+        "shared/schemas/results.schema.json": "f05394620b1a668d11641b564aad7f45d72e426026f26ca0e1195aed54d8f449",
+        "shared/schemas/vendors.schema.json": "b0b61480b3b3982aa182ba4352df54f19210b649de1424249a15dfdc58771b22",
+        "shared/scripts/capture.py": "3b105a84b8a7cc868351b8f8b7c1b1957be270beff001184cba8496c5e42a21b",
+        "shared/scripts/evidence_check.py": "9633866a88a2227b184fcc235a8ae84664eb4a9e1294c9edb583817743bf1244",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/log_run.py": "6f25d65cafc6548406af4bd33048a0c4659b1b4a3e9b4950d79917cd20c9b9a6",
+        "shared/scripts/report_check.py": "50c891c46c72a15288bf4dc49af75f9f6a83dcb1b5dd9b355e4f7ae66e6f48c6",
+        "shared/scripts/stamp.py": "4cf86f1891ae0017abea2391c27310f7f926c5a0b77a46b0fab7cbecbb03c939",
+        "shared/scripts/validate_artifacts.py": "b285f3cc0a9d1104e1fbf572775f82337007aaf6cad9bb7c2c5343521dd1d57a",
+        "shared/scripts/version_check.py": "69f8f19901a2aeb277fd2d86f163b65933ff1b1cefdfa2f902d111b7c308c07d",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "industry-auto-retail",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "files": {
+        "CHANGELOG.md": "c58471f3d1f5daf41d263aea626dfd92dad30b74a1a2a644a4e370162ea2bb1b",
+        "SKILL.md": "03a060f30122c2506619ac3ddcc19ec9a8d2d7b6236cb430009008c0ffdba4af",
+        "contract.json": "c762613c074fb28130b954154a8d1e0d45aeec177e69165da08a6e21ed42c64e",
+        "references/auto-retail.md": "78a5a17460d0a708eccaa3a74c43f910f645e318dd3fd95a14deafc044eb0043"
+      }
+    },
+    {
+      "name": "internal-tool-design",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/design-principles.md",
+        "shared/writing-standard.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py",
+        "shared/interview.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "dbcbadaedafb659fda145bac42a5ad284c4c5f0011e39b2e78aa849461d18dbe",
+        "SKILL.md": "0ccbc3c13b3364be1676d92d1b842f85f411a2aec3d2b758a43570ccf0ef475e",
+        "contract.json": "324122789bb145d03fecbede23a97e69b0b54ad6c43f874d04c61146f247908d",
+        "references/spec-template.md": "56a3e4337f147a8daba084c690be959f9d2fe5b8e3cef27e55a1021eb2daad0b"
+      },
+      "include_files": {
+        "shared/design-principles.md": "3b395870c05433670a44432abcb0dd46e58a6457c6f0652a3ddd46311329e3fd",
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/interview.md": "c5b0a6ed4498ca671855ab78623220a6582a6ff0597f3f1a569ada9b71a43962",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "measurement",
+      "source_status": "new in 0.5.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/schemas",
+        "shared/scripts",
+        "shared/evidence-rules.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/writing-standard.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "5029a5f8c179f85a8bafe3a7383db57d28f14007584446eca78c5d20bcb88ad0",
+        "SKILL.md": "99f964424e22edca7c7be8aa7785444996de2d0c41188ac94ea40e7530497716",
+        "contract.json": "089221ae08f9b25c0e2c3743b4a7e2e1bb8e9a520d7615ff251a9802dbaaa49b",
+        "references/measurement.md": "e040c6583d7786028b93c8b949eb6c20ba0b8039c383bb18af13644f10d4677e",
+        "scripts/sample_size.py": "ff2acdaf3d83869c6fc79ca985c924c3ce8783cace9a1242900d4ca9a03a27b8",
+        "scripts/test_sample_size.py": "1527550a4f5315eb937c9b27d8f95d48e38d28d2fe5ca59a55a6d0800d076a7e"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/schemas/benchmark.schema.json": "c397ef35e548984cc3492aacd7a2362dab905a74b14cbf208cfaafe41b306641",
+        "shared/schemas/common.schema.json": "3239cf57e6c81bc2e4802cc7bffd96dca1ea709edba9111a21131770f8991896",
+        "shared/schemas/findings.schema.json": "ae6429eb4bcebeaa594de14d481e41dd5d59e7cbd4407f93f473c1c855e4c337",
+        "shared/schemas/kpi-tree.schema.json": "934d4984e251b8f91bdffc6c9299e8b5e4700e61957562d556d9ff9b1bd24972",
+        "shared/schemas/opportunities.schema.json": "236741f0913300f8128ba3736e7b624f0428887f48740d7269b26be5692e0b7e",
+        "shared/schemas/record.schema.json": "f5afd57a6d2644772da4217340607b5241f4db660039de3dbac975634cd1952b",
+        "shared/schemas/results.schema.json": "f05394620b1a668d11641b564aad7f45d72e426026f26ca0e1195aed54d8f449",
+        "shared/schemas/vendors.schema.json": "b0b61480b3b3982aa182ba4352df54f19210b649de1424249a15dfdc58771b22",
+        "shared/scripts/capture.py": "3b105a84b8a7cc868351b8f8b7c1b1957be270beff001184cba8496c5e42a21b",
+        "shared/scripts/evidence_check.py": "9633866a88a2227b184fcc235a8ae84664eb4a9e1294c9edb583817743bf1244",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/log_run.py": "6f25d65cafc6548406af4bd33048a0c4659b1b4a3e9b4950d79917cd20c9b9a6",
+        "shared/scripts/report_check.py": "50c891c46c72a15288bf4dc49af75f9f6a83dcb1b5dd9b355e4f7ae66e6f48c6",
+        "shared/scripts/stamp.py": "4cf86f1891ae0017abea2391c27310f7f926c5a0b77a46b0fab7cbecbb03c939",
+        "shared/scripts/validate_artifacts.py": "b285f3cc0a9d1104e1fbf572775f82337007aaf6cad9bb7c2c5343521dd1d57a",
+        "shared/scripts/version_check.py": "69f8f19901a2aeb277fd2d86f163b65933ff1b1cefdfa2f902d111b7c308c07d",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "product-discovery",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/writing-standard.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py",
+        "shared/interview.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "598facb4052951410ef19385f225c1c730dd4a2f74bc557b12833eafe0ed9557",
+        "SKILL.md": "01cf3bcc2159edaf0046c55adaaeef7b1ab76d9ac768b4988602bc10fa037b4d",
+        "contract.json": "851e209bb1e531ebe27f2c0485ccf15d2fc127eb7f29c441aef0a3c7def110c7",
+        "references/discovery.md": "342c0139a9889f9e47cd4e46b971e3236c89e648b815238d0d3ed56ab9b9719f"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/interview.md": "c5b0a6ed4498ca671855ab78623220a6582a6ff0597f3f1a569ada9b71a43962",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "product-launch",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/writing-standard.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py"
+      ],
+      "files": {
+        "CHANGELOG.md": "1ba6a090343cff826a5c927c78eae1fa431f3669cd8112be1a2ee4d746a68f86",
+        "SKILL.md": "a7e608c3d065e4dbc643df7f6e84d0cfb58e6187e8e354a595cc9f66696cad1b",
+        "contract.json": "ab9bc5df82cc530786b15714b7fa0b5b686d7c179fb95925da53de0dbb49121d",
+        "references/launch.md": "cf4b5ebc859098afd2d66967a3b9e056807bb43edb4628fbdb584cac8122d641"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "product-planning",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/writing-standard.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py"
+      ],
+      "files": {
+        "CHANGELOG.md": "2601866afa01feddbb014164824a11a7bf10dbd4396bfe58b543865cb5ce3bf8",
+        "SKILL.md": "81596b96f20548a25550dec85d3d74e530a0af35e94a9b269d4e4c8a2e2c0dd7",
+        "contract.json": "f7af134c82876732f32762e12c5d2febce8c3b6f29510423cfa291304d2bb328",
+        "references/planning.md": "4727b30d806ce11d86945c61f9299204213e750cb810db0fd591771ec4ea32dd",
+        "scripts/prioritize.py": "6f6f38c85d131d67ad725c1e68d41eff76bdba874b3bfe0ae6c93d89372b5de8",
+        "scripts/test_prioritize.py": "bcdd9f9d8ebd625bfe148b8843ff86d1a043a42e1b118e138e2d9bb82b6f34f1"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "product-spec",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/writing-standard.md",
+        "shared/design-principles.md",
+        "shared/the-algorithm.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py",
+        "shared/interview.md"
+      ],
+      "files": {
+        "CHANGELOG.md": "e2ed9465128b7706cbc4bbdcf190f26de8933da56bfce5dc1638ed726856f3a0",
+        "SKILL.md": "e3a4b03bdd3e60142387a07627b6189dc540eb0ab6d00cf4f42ab50aad8775ec",
+        "contract.json": "cdb1e534688f1e1c456509045837aba8b4f438fd8cb75822f1ad277e8452e02b",
+        "references/edge-cases.md": "6d82e1877fbd82b952de34690002413d0374a663297570f0afd706f4a51aa002",
+        "references/prd-template.md": "0b120d90f375bc208b47ab091194519685a7a2c5b8493e0deaf90f4ecbe6735e"
+      },
+      "include_files": {
+        "shared/design-principles.md": "3b395870c05433670a44432abcb0dd46e58a6457c6f0652a3ddd46311329e3fd",
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/interview.md": "c5b0a6ed4498ca671855ab78623220a6582a6ff0597f3f1a569ada9b71a43962",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/the-algorithm.md": "ae3dcdfbffc0b865a15c5616adab93efd88d58cbe2f9ba720ad37bb8a67c8caf",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    },
+    {
+      "name": "stakeholder-comms",
+      "source_status": "new in 0.10.0",
+      "metadata_status": "n/a",
+      "export_group": "main",
+      "includes": [
+        "shared/evidence-rules.md",
+        "shared/writing-standard.md",
+        "shared/in-house.md",
+        "shared/scripts/writing_check.py",
+        "shared/scripts/lessons.py"
+      ],
+      "files": {
+        "CHANGELOG.md": "d24d6467a091bc3b389318f539916c2e948d857bda3da503d3900bebccc6f99b",
+        "SKILL.md": "b5fe38d1c0fb8ce2d6870ed3a4735065344144c663ed3c4a99692de8e19422f4",
+        "contract.json": "04902827bac6d5b3f39ad8e788518e4d73adc787305126c0f3a2cbf363180eb8",
+        "references/formats.md": "4ea01d9a1647b412cda13444e052fefda3ed5dbacf78f9d90993cd9362284231"
+      },
+      "include_files": {
+        "shared/evidence-rules.md": "358b5ead15f2564d22ebf6e7f87194c097a283af33c21043b9eae592300c2c55",
+        "shared/in-house.md": "23b5a3ddab3e61b2ac7d347bec86bc8ff93a1d2db4dd7d206775a84ed3ee5437",
+        "shared/scripts/lessons.py": "8c99e25028b79239dc0f73110c2ddd0cafbefe72c8222261c4bde6b894e1fa2e",
+        "shared/scripts/writing_check.py": "3851a9621776745c9e4fda4963230547ae5c6aece8cb903e11d3bedbcda9db7a",
+        "shared/writing-standard.md": "e8fc31d180958cd008f0b6a31624aae884f7243bf03836b9d1487c2f1d9f6a3b"
+      }
+    }
+  ]
+}

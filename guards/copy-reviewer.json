@@ -1,0 +1,152 @@
+{
+ "## Check the writing": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Draft from substance and voice": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Establish the brief before writing or reviewing": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Load only the guidance needed": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "## Review and deliver": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Audience:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Constraints:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Medium:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Purpose:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Reader effort:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Specificity:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Substance:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Truth and behavior:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ },
+ "**Voice and rhythm:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "962eb01",
+   "reason": "Import reviewed personal skills and Claude portability preview"
+  }
+ }
+}

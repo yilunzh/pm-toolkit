@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "triggers": [
+  "design the workflow and screens for a staff app",
+  "redesign our appraisal tool",
+  "reconditioning tracking tool",
+  "service-lane tool",
+  "app for technicians",
+  "turn this back-office process into a tool",
+  "internal tool for staff",
+  "desking tool for salespeople"
+ ],
+ "items": [
+  {
+   "id": "role-walkthrough",
+   "kind": "reviewer_ran",
+   "match": "role|walk",
+   "when": "always",
+   "if_written": "prototype/index.html",
+   "fix": "have a fresh foreground subagent walk each role's job through the prototype (step 12)"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

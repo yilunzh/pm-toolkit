@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "triggers": [
+  "quarterly roadmap for my team",
+  "write OKRs for my team",
+  "prioritize this backlog",
+  "what should we cut to fit capacity",
+  "now-next-later roadmap",
+  "push back on this stakeholder request"
+ ],
+ "items": [
+  {
+   "id": "scores-computed",
+   "kind": "check_passed",
+   "script": "prioritize.py",
+   "when": "always",
+   "if_written": "*.csv",
+   "fix": "compute the scores with python3 scripts/prioritize.py <items.csv> --method rice (Scoring)"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

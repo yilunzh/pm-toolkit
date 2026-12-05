@@ -1,0 +1,242 @@
+{
+ "## Answer style": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Full plan, in this order": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-pilot-plan"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-lead-routing-comp"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Size the launch": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Adoption and results:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Communications:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Don't launch on regulated ground without the reviewer.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Enablement:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-lead-routing-comp"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Hand the build to build-release.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Keep the old way available until the new one is proven,**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-lead-routing-comp"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Lead with the decision and the next action.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Match the size of the question.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Measure adoption.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Pilot results are not network results.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-post-review"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Pilot:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-pilot-plan"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Post-launch review**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-post-review"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Readiness:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Ready means checked.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Rollout waves:**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "launch-pilot-plan"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Tier 1 (large):**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Tier 2 (medium):**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Tier 3 (small):**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**What's launching and the outcome it should move,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ }
+}

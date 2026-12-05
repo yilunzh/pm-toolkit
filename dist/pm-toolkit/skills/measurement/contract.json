@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "triggers": [
+  "KPI tree",
+  "tracking plan",
+  "sample size for the test",
+  "did the variant win",
+  "A/B test results",
+  "experiment design",
+  "conversion funnel measurement",
+  "success-fee eligibility",
+  "baseline metrics for the site"
+ ],
+ "items": [
+  {
+   "id": "evidence-check",
+   "kind": "check_passed",
+   "script": "evidence_check.py",
+   "when": "client_repo",
+   "if_written": "workspace/record.json",
+   "fix": "run python3 shared/scripts/evidence_check.py workspace/record.json --stage measure (or qualify)"
+  },
+  {
+   "id": "artifacts-valid",
+   "kind": "check_passed",
+   "script": "validate_artifacts.py",
+   "when": "client_repo",
+   "if_written": "*.json",
+   "fix": "validate with python3 shared/scripts/validate_artifacts.py --folder <client repo>"
+  },
+  {
+   "id": "run-logged",
+   "kind": "run_logged",
+   "when": "client_repo"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

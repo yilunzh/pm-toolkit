@@ -1,0 +1,252 @@
+{
+ "## Answer style": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Passes": {
+  "guard": {
+   "kind": "check",
+   "ref": "prototype_check.py"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-parts-lookup"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**A prototype is not production,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Acceptance criteria.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Ask about pay early.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Don't design around a control.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**In chat, give the summary**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Integrations.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-recon-board"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Interview before the first draft.**": {
+  "guard": {
+   "kind": "eval",
+   "ref": "interview A/B with a simulated owner (pm-toolkit PR, 0.17.0)"
+  },
+  "origin": {
+   "commit": "a556441",
+   "reason": "Interview the owner before the first draft of formulation work"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Metrics.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Never invent the current process, volumes or times.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-parts-lookup"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**One system of record per piece of data.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Prototype, when asked.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "prototype_check.py"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Question, delete, simplify, then automate**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Report the design.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Roles and jobs.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Roles and permissions.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-appraisal"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Rollout.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Screens.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-service-checkin"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**The workaround is the competition.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Today's workflow.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-no-observation"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Walk each role's job, by fresh eyes.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Workflow and states.**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "itd-recon-board"
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ }
+}

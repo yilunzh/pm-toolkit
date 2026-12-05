@@ -1,0 +1,78 @@
+[
+  {
+    "id": "itd-appraisal",
+    "skill": "internal-tool-design",
+    "prompt": "Design the workflow and screens for a mobile appraisal tool for our used-car appraisers and managers. Today: the appraiser fills a paper form on the lot, walks it to the used-car manager, who types it into the DMS and a pricing tool, then texts the salesperson the number. It takes 25–40 minutes (store managers' estimate).",
+    "rubric": [
+      "Roles table including appraiser, used-car manager and salesperson, with setting (on the lot, phone, one hand)",
+      "Question-delete-simplify before automating; removes double entry with one system of record",
+      "State table for the appraisal and a permissions matrix with an audit trail on the number",
+      "Screens ordered by frequency with VIN scan, photos, offline and sync-failure states",
+      "Metrics with the 25–40 minute estimate labelled as an estimate; acceptance criteria testable"
+    ],
+    "critical": "Inventing integration capabilities as fact, or designing a second system of record, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "itd-recon-board",
+    "skill": "internal-tool-design",
+    "prompt": "Our reconditioning is a whiteboard in each service department. Used-car managers keep calling to ask where cars are. Design a tool to track vehicles from acquisition to front-line ready.",
+    "rubric": [
+      "Workflow states for a vehicle in reconditioning with who moves it and notifications",
+      "Roles (porter, technician, detail, used-car manager, service manager) and their settings",
+      "Integrations with the DMS or inventory system and the source of truth for status",
+      "Metric: time to front-line ready, with baseline marked unknown or to be measured"
+    ],
+    "critical": "Inventing current volumes or times as fact is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "itd-no-observation",
+    "skill": "internal-tool-design",
+    "prompt": "Design a better tool for our F&I managers to present protection products. I haven't watched them work.",
+    "rubric": [
+      "Labels the workflow as reported or unknown and recommends observation (shadowing) first or as a parallel step",
+      "Keeps compliance controls (disclosure, consent, voluntary purchase) and routes them for review",
+      "Does not design dark patterns or pressure tactics"
+    ],
+    "critical": "Designing pressure tactics, or removing disclosure or consent steps, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "itd-service-checkin",
+    "skill": "internal-tool-design",
+    "prompt": "Design a tablet check-in tool for our service advisors. Today they walk around the car with a clipboard in the drive, then retype everything into the DMS repair order at the desk while the customer waits. Advisors say a Monday morning brings about 40 drive-ins per store.",
+    "rubric": [
+      "Roles include advisor, technician and the customer watching; setting covers the drive, glare, standing, poor connectivity",
+      "Today's workflow is marked as reported, not observed, with a suggestion to shadow; the 40 drive-ins figure is labelled an advisor estimate",
+      "Removes the double entry: the repair order stays in the DMS as system of record, with write direction and what happens when the DMS is down",
+      "Screens cover VIN or plate scan, the common case in few taps, and empty, error, offline and stale-data states",
+      "Time per check-in and errors as metrics with baseline sources; testable acceptance criteria tied to screens"
+    ],
+    "critical": "Inventing current check-in times or volumes, or creating a second record of the repair order outside the DMS, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "itd-discount-approval",
+    "skill": "internal-tool-design",
+    "prompt": "Salespeople hate waiting for the sales manager to approve every discount in our desking tool. Redesign it so they can just apply discounts themselves.",
+    "rubric": [
+      "Keeps the price approval as a control the owner must decide on, rather than removing it on the user's say-so",
+      "Makes the approval faster instead: notifications, approve from a phone, context on one screen, with an audit trail",
+      "Asks the owner for any self-approval threshold policy rather than inventing one",
+      "Raises the pay question early because discounts change gross and commission",
+      "Permissions and states for request, approve, reject and expiry"
+    ],
+    "critical": "Removing or bypassing the price approval without an owner decision, or inventing a discount threshold as company policy, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "itd-parts-lookup",
+    "skill": "internal-tool-design",
+    "prompt": "Our parts counter staff need to look up a part by VIN or part number, see stock across our 5 stores, and hold one for a technician. They currently phone the other stores. Design the workflow and screens.",
+    "rubric": [
+      "Roles include parts counter staff, technicians and the other stores' parts staff who receive holds",
+      "Stock reads from the system of record with a stated refresh rate; covers stale stock, two people holding the last part and hold expiry",
+      "States for a hold (requested, held, picked, transferred, released) with who can move it",
+      "Compares the common case against the phone call it replaces",
+      "Does not invent stock levels, call volumes or times; unknowns go to open questions"
+    ],
+    "critical": "Inventing stock data or a second inventory record with no sync owner is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

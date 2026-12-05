@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "triggers": [
+  "recommend a strategy",
+  "compare these options and recommend",
+  "build or buy",
+  "which pricing model should we use",
+  "which niche should we focus on",
+  "decision brief with tradeoffs",
+  "which segment should we focus on"
+ ],
+ "items": [
+  {
+   "id": "independent-review",
+   "kind": "reviewer_ran",
+   "match": "review-rubric|independent review|artifact-reviewer|reviewer",
+   "when": "wrote_document",
+   "fix": "delegate an independent review to a separate subagent with the rubric (Independently review and iterate), or waive it and label a self-review as the skill says"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

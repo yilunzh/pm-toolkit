@@ -1,0 +1,9 @@
+{
+  "minimum_trigger_tasks": 6,
+  "minimum_non_trigger_tasks": 1,
+  "minimum_routing_cases": 3,
+  "exempt": {
+    "copy-reviewer": "Pre-0.4 skill; tasks are added as it enters the daily evaluation loop.",
+    "business-strategy-copilot": "Pre-0.4 skill; tasks are added as it enters the daily evaluation loop."
+  }
+}

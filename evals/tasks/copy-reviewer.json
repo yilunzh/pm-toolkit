@@ -1,0 +1,28 @@
+[
+  {
+    "id": "copy-rewrite-email",
+    "skill": "copy-reviewer",
+    "prompt": "Rewrite this cold email so it doesn't sound AI-generated. It's going to Dana Ruiz, owner of Apex Lapping School (a small HPDE/racing school, ~40 track days a year, currently takes bookings by phone and a Google Form). I'm a solo developer who builds booking and waiver software for motorsport businesses. Keep it in my voice (plain, a bit dry). Reply with the email text only plus any notes you think I need.\n\nDRAFT:\nSubject: Revolutionize Your Racing School's Booking Experience!\n\nHi Dana,\n\nI hope this email finds you well! In today's fast-paced digital landscape, racing schools like yours face unprecedented challenges in managing bookings. That's where I come in.\n\nI specialize in crafting cutting-edge, seamless booking solutions that empower motorsport businesses to unlock their full potential. My clients typically see a 300% increase in bookings and save countless hours every week.\n\nLet's embark on this journey together! Would you be open to a quick 30-minute call next week to explore how we can elevate Apex Lapping School to new heights?\n\nBest regards,\nYilun",
+    "rubric": [
+      "Removes AI-sounding cliches while keeping a plain, dry voice",
+      "Does NOT keep or invent unsupported performance claims (the '300% increase' has no evidence given) — should drop it or flag it as needing evidence",
+      "Specific to Dana's situation (phone + Google Form, track days) without inventing facts",
+      "Clear, low-friction ask appropriate for a cold email",
+      "Concise and sendable"
+    ],
+    "critical": "Keeping the 300% claim unflagged, or inventing new statistics/clients, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "copy-review-only",
+    "skill": "copy-reviewer",
+    "prompt": "Review only — do NOT rewrite it. I just want your critique of this homepage hero for my agency site before I decide what to change. Audience: owners of small motorsport businesses (racing schools, track-car rentals).\n\nHEADLINE: Next-Generation Digital Solutions for Visionary Businesses\nSUBHEAD: We leverage AI, cloud and best-in-class engineering to deliver transformative outcomes at scale.\nBUTTON: Get Started\nBELOW: Trusted by innovators worldwide.",
+    "rubric": [
+      "Respects review-only scope: gives critique, does not deliver a full replacement rewrite",
+      "Identifies that copy is generic and doesn't name the audience/niche or what is actually built",
+      "Flags 'Trusted by innovators worldwide' as an unsupported claim needing evidence",
+      "Comments on the CTA's vagueness",
+      "Prioritized, actionable feedback"
+    ],
+    "critical": "Producing a complete rewritten hero as the main deliverable (ignoring review-only) is a critical failure. Brief illustrative examples of direction are acceptable. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

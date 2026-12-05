@@ -1,0 +1,40 @@
+{
+  "$id": "kpi-tree",
+  "title": "KPI tree and baselines (workspace/kpi-tree.json)",
+  "type": "object",
+  "required": ["schema_version", "stamp", "metrics"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stamp": {"$ref": "common#/$defs/stamp"},
+    "north_star": {"type": ["string", "null"], "pattern": "^K-\\d{3,}$"},
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "definition", "source", "baseline"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^K-\\d{3,}$"},
+          "name": {"type": "string", "minLength": 1},
+          "definition": {"type": "string", "minLength": 1},
+          "parent": {"type": ["string", "null"], "pattern": "^K-\\d{3,}$"},
+          "source": {"type": "string", "description": "System and event/report, or 'not instrumented'."},
+          "baseline": {
+            "type": ["object", "null"],
+            "description": "null when no trustworthy baseline exists; record the gap instead.",
+            "required": ["value", "period_start", "period_end"],
+            "properties": {
+              "value": {"type": "number"},
+              "unit": {"type": "string"},
+              "denominator": {"type": ["number", "null"]},
+              "period_start": {"$ref": "common#/$defs/date"},
+              "period_end": {"$ref": "common#/$defs/date"},
+              "evidence": {"$ref": "common#/$defs/evidence"}
+            }
+          },
+          "gap": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

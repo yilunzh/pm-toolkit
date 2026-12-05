@@ -1,0 +1,90 @@
+{
+  "$id": "common",
+  "title": "Shared definitions referenced by every pm-toolkit artifact schema",
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}"
+    },
+    "stamp": {
+      "type": "object",
+      "description": "Which skill content produced this artifact, and on which host. skill_sha256 is the SKILL.md hash from source-manifest.json.",
+      "required": [
+        "plugin_version",
+        "skill",
+        "skill_sha256",
+        "produced_at"
+      ],
+      "properties": {
+        "plugin_version": {
+          "type": "string",
+          "pattern": "^pm-toolkit@(\\d+\\.\\d+\\.\\d+|unknown)$"
+        },
+        "skill": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]{1,64}$"
+        },
+        "skill_sha256": {
+          "type": "string",
+          "pattern": "^([0-9a-f]{64}|unknown)$"
+        },
+        "produced_at": {
+          "$ref": "#/$defs/date"
+        },
+        "host": {
+          "type": "string",
+          "description": "Where the skill ran, such as claude-code, claude-code-cloud, claude-chat, cowork or codex. Optional; stamps written before 0.11.0 have none.",
+          "pattern": "^[a-z0-9-]{1,40}$"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Where a claim can be checked. Never a description of evidence that was not captured.",
+      "required": [
+        "type",
+        "ref",
+        "captured_at"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "url",
+            "screenshot",
+            "file",
+            "analytics",
+            "interview",
+            "document",
+            "observation",
+            "export"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "captured_at": {
+          "$ref": "#/$defs/date"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "level": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low"
+      ]
+    }
+  }
+}

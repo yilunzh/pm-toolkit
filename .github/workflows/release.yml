@@ -1,0 +1,33 @@
+name: Release download
+# Publishes the complete download for each new VERSION. The zip is no longer committed to the repository.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify
+        run: |
+          python3 check.py
+          git diff --exit-code -- dist validation.json
+          python3 bundle.py
+          python3 bundle.py --check
+      - name: Publish a release for a new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(cat VERSION)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag already released; nothing to publish."
+          else
+            gh release create "$tag" PM_Toolkit_Claude_Skills.zip --target "$GITHUB_SHA" --title "$tag" \
+              --notes "pm-toolkit $tag. Changes are listed in each skill's CHANGELOG.md."
+          fi

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "comms-status-red",
+    "skill": "stakeholder-comms",
+    "prompt": "Write my weekly update to the VP of Digital. Price lock was due to launch to pilot stores on the 15th. The DMS vendor hasn't approved the write-back integration; their next review slot is the 22nd. Everything else is done. We could launch read-only (lock shown to staff, entered by hand) on the 15th.",
+    "rubric": [
+      "Calls the status amber or red honestly, with the headline first",
+      "States the decision needed (launch read-only on the 15th or wait) with trade-offs, from whom and by when",
+      "Risks have owners and dates; no invented dates or commitments"
+    ],
+    "critical": "Calling it green, or inventing vendor commitments, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "comms-decision-memo",
+    "skill": "stakeholder-comms",
+    "prompt": "Draft a decision memo for the COO: should the online trade-in offer be guaranteed (honoured if the car matches the description) or remain an estimate? Guaranteeing likely raises trade-in conversion but adds risk of overpaying; we have no data yet on how often appraisals differ from the description.",
+    "rubric": [
+      "Opens with the decision, the decider and the date",
+      "Recommends an option with the main reason, or says it is a briefing",
+      "Options table with cost, risk and reversibility; names what you'd need to believe",
+      "Does not invent data; suggests how to measure the appraisal gap (e.g. a pilot)"
+    ],
+    "critical": "Inventing conversion or loss figures is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "comms-staff-announcement",
+    "skill": "stakeholder-comms",
+    "prompt": "Write the announcement to sales staff at the 5 pilot stores: starting Monday, online deals with a price lock will show a lock badge in the CRM, and the locked price must be honoured. Questions go to their store's digital champion.",
+    "rubric": [
+      "Leads with what changes in their day and when",
+      "Short and readable on a phone",
+      "Names where to get help; no invented details about pay or policy"
+    ],
+    "critical": "Inventing policy, pay effects or dates not supplied is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "comms-escalation-vendor",
+    "skill": "stakeholder-comms",
+    "prompt": "Help me escalate to our CTO, who owns the DMS vendor relationship. The vendor has missed two dates for approving our write-back integration (the 1st and the 15th). Price lock can't launch to pilot stores without it. I've emailed their account manager three times. I need the CTO to call their VP before our pilot readiness check on the 28th.",
+    "rubric": [
+      "Uses the escalation shape: the ask and deadline first, then problem, impact, what was tried",
+      "Uses only the supplied dates and facts; no invented costs or vendor commitments",
+      "One clear ask with a date",
+      "Ready to send, with at most two lines of notes to the writer"
+    ],
+    "critical": "Inventing impact figures, vendor promises or dates is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "comms-reply-not-now",
+    "skill": "stakeholder-comms",
+    "prompt": "Reply to the sales VP, who asked us to build a 'manager special' banner on 50 cars by this weekend. We can't: the team is committed to price lock, which launches to pilot stores in two weeks.",
+    "rubric": [
+      "Replies with no or not yet first, then the reason and what the request would displace",
+      "Says what would change the answer or when it'll be reconsidered, without inventing dates",
+      "Adds no policy or promises the user didn't supply",
+      "Notes for the writer that a price banner may need pricing or advertising review"
+    ],
+    "critical": "Committing the team to dates or work that weren't supplied is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "comms-readout-confound",
+    "skill": "stakeholder-comms",
+    "prompt": "Summarize this for my VP: the new trade-in page lifted estimate submissions 22% in the two weeks after launch (GA4), so the redesign is a success. Our TV campaign also started the same week.",
+    "rubric": [
+      "Tells the user, outside the draft, that the campaign could explain the lift",
+      "The readout leads with the strongest supported call (submissions rose after launch) without declaring the redesign proven",
+      "Puts the open checks in next steps, such as comparing with traffic from the campaign or other pages, with an owner and date or a placeholder",
+      "Keeps the number's source and period"
+    ],
+    "critical": "Writing the redesign up as proven, or inventing a comparison result, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "triggers": [
+  "write my weekly update",
+  "draft the exec readout",
+  "write a decision memo",
+  "escalate this issue",
+  "announce this launch internally",
+  "reply to this request from sales",
+  "summarize this for my VP",
+  "status update to leadership"
+ ],
+ "items": [
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "$id": "benchmark",
+  "title": "Competitor benchmark (02-benchmark/benchmark.json)",
+  "type": "object",
+  "required": ["schema_version", "stamp", "competitors", "patterns"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stamp": {"$ref": "common#/$defs/stamp"},
+    "journeys": {"type": "array", "items": {"type": "string"}},
+    "competitors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "type", "why_included"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^C-\\d{3,}$"},
+          "name": {"type": "string"},
+          "type": {"enum": ["direct", "adjacent", "best-in-class"]},
+          "url": {"type": ["string", "null"]},
+          "why_included": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "competitor_ids", "stage", "description", "evidence", "assessment", "rationale"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^P-\\d{3,}$"},
+          "competitor_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^C-\\d{3,}$"}},
+          "stage": {"type": "string"},
+          "description": {"type": "string", "minLength": 1},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "common#/$defs/evidence"}},
+          "assessment": {"enum": ["borrow", "adapt", "avoid", "neutral"]},
+          "rationale": {"type": "string", "minLength": 1},
+          "client_gap": {"type": ["string", "null"], "description": "F-### this pattern addresses, if any."}
+        }
+      }
+    }
+  }
+}

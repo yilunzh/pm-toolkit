@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "stamp": {
+  "plugin_version": "pm-toolkit@0.8.2",
+  "skill": "digital-audit",
+  "skill_sha256": "unknown",
+  "produced_at": "2026-11-12"
+ },
+ "subject": {
+  "name": "Crumb & Co online ordering",
+  "url": "https://crumb.example",
+  "systems": [
+   "Square Online"
+  ]
+ },
+ "track": "consumer",
+ "scope": [
+  "ordering",
+  "checkout"
+ ],
+ "not_assessed": [
+  "post-order emails (no test order authorized)"
+ ],
+ "findings": [
+  {
+   "id": "F-001",
+   "title": "Prices and service fee appear only at payment",
+   "observation": "Product cards show no prices; prices and a $2.50 service fee first appear at step 3 of checkout.",
+   "evidence": [
+    {
+     "type": "screenshot",
+     "ref": "site/order.html",
+     "captured_at": "2026-11-12"
+    }
+   ],
+   "stage": "discovery",
+   "category": "conversion",
+   "severity": "high",
+   "confidence": "high",
+   "affected_metric": "K-001",
+   "recommendation": "Show prices on cards and fees before checkout"
+  },
+  {
+   "id": "F-002",
+   "title": "Account required before ordering",
+   "observation": "Checkout step 1 forces account creation with five fields including birthday.",
+   "evidence": [
+    {
+     "type": "screenshot",
+     "ref": "site/checkout.html",
+     "captured_at": "2026-11-12"
+    }
+   ],
+   "stage": "checkout",
+   "category": "conversion",
+   "severity": "high",
+   "confidence": "high",
+   "affected_metric": "K-001",
+   "recommendation": "Offer guest checkout"
+  },
+  {
+   "id": "F-003",
+   "title": "Pickup time is free text",
+   "observation": "Buyers type a pickup day and time; staff report orders for Mondays and before opening.",
+   "evidence": [
+    {
+     "type": "screenshot",
+     "ref": "site/checkout.html",
+     "captured_at": "2026-11-12"
+    },
+    {
+     "type": "interview",
+     "ref": "owner call notes 2026-11-10",
+     "captured_at": "2026-11-10"
+    }
+   ],
+   "stage": "checkout",
+   "category": "usability",
+   "severity": "medium",
+   "confidence": "high",
+   "affected_metric": "K-001",
+   "recommendation": "Pickup slot picker within opening hours"
+  },
+  {
+   "id": "F-004",
+   "title": "Cakes and catering have no ordering path",
+   "observation": "Cake page says to email; catering has no page at all.",
+   "evidence": [
+    {
+     "type": "screenshot",
+     "ref": "site/cakes.html",
+     "captured_at": "2026-11-12"
+    }
+   ],
+   "stage": "discovery",
+   "category": "conversion",
+   "severity": "medium",
+   "confidence": "medium",
+   "affected_metric": "K-001",
+   "recommendation": null
+  },
+  {
+   "id": "F-005",
+   "title": "No allergen information before purchase",
+   "observation": "No product or checkout page lists allergens.",
+   "evidence": [
+    {
+     "type": "screenshot",
+     "ref": "site/order.html",
+     "captured_at": "2026-11-12"
+    }
+   ],
+   "stage": "discovery",
+   "category": "trust",
+   "severity": "high",
+   "confidence": "high",
+   "affected_metric": "K-001",
+   "recommendation": "Show allergens per product"
+  }
+ ]
+}

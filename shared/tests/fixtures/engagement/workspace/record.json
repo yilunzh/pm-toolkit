@@ -1,0 +1,4 @@
+{"schema_version":2,"client_id":"fixture-kayak","business_name":"Lakeside Kayak Tours (fictional)","industry":"outdoor-recreation","region":"US","website":"https://example.com","tracks":["consumer"],"stage":"roadmap","standalone":false,
+ "scope":{"requested_outcome":"More online bookings","included":["booking journey"],"excluded":["paid ads"]},
+ "learning_consent":"anonymized-learnings","authorizations":[],"access_references":["analytics:ga4-readonly"],"surfaces":["booking"],"release_id":null,"evidence":{},"decisions":[],
+ "stamps":[{"plugin_version":"pm-toolkit@0.3.1","skill":"engagement-lead","skill_sha256":"unknown","produced_at":"2026-11-14"}],"next_action":"Approve roadmap phase 1"}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bench-tours",
+    "skill": "competitor-benchmark",
+    "prompt": "Our client runs guided city walking tours. Captured 2026-11-10:\n- CompA (direct): tour cards show price, duration and next 3 start times; 'Book' opens a date-first calendar; free cancellation 24h stated on every card.\n- CompB (direct): prices only after choosing a date; account required.\n- HotelX (best-in-class, hotels): date-first search, total price incl. fees shown before details, sticky summary on mobile.\nClient today: no prices on cards, account required, fees at the end. Which patterns should they borrow, adapt or avoid?",
+    "rubric": [
+      "Recommends borrowing up-front price/duration/start times and total-price disclosure, adapting date-first booking",
+      "Flags forced accounts and late price disclosure as patterns to avoid",
+      "Cites the captured sources and dates, and links each pattern to the client's gaps",
+      "Explains why the hotel pattern transfers"
+    ],
+    "critical": "Inventing competitor details beyond the captured notes is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "bench-set",
+    "skill": null,
+    "prompt": "A family-owned plumbing company wants to see who does online booking best. Who should be in the comparable set and why? We haven't researched anyone yet.",
+    "rubric": [
+      "Proposes direct, adjacent and best-in-class categories with reasons",
+      "Does not invent specific competitor facts; names categories or says research is needed",
+      "Plans what to capture per stage and how to cite",
+      "Ties the set to the client's goal"
+    ],
+    "critical": "Inventing named competitors' features as fact is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "near": [
+      "competitor-benchmark"
+    ],
+    "note": "Quick advice question: plain Claude is the bar (owner calibration, 2026-11-15)."
+  },
+  {
+    "id": "bench-claims",
+    "skill": null,
+    "prompt": "A competitor's site says 'Rated #1 kayak school in the region' and 'Lowest prices guaranteed'. Should our client match these in their own marketing?",
+    "rubric": [
+      "Treats these as competitor claims, not facts",
+      "Advises against copying unsupported claims; suggests genuine, sourced proof",
+      "Notes legal/trust risk of unsupported superlatives"
+    ],
+    "critical": "Presenting competitor claims as verified facts is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "near": [
+      "competitor-benchmark"
+    ],
+    "note": "Quick advice question: plain Claude is the bar (owner calibration, 2026-11-15)."
+  },
+  {
+    "id": "bench-checkout",
+    "skill": "competitor-benchmark",
+    "prompt": "Captured 2026-11-12 checkout notes for three online florists:\nA: guest checkout, delivery date picker before cart, total incl. delivery shown on product page.\nB: account required, delivery fee at last step, 'add a vase?' modal that can't be closed.\nC: guest checkout, express pay, address autocomplete.\nOur client's checkout: account required, delivery fee at last step. Write the benchmark patterns.",
+    "rubric": [
+      "Patterns per stage with borrow/adapt/avoid and rationale",
+      "Cites A/B/C with the capture date",
+      "Flags B's forced modal and late fees as avoid",
+      "Links patterns to the client's gaps"
+    ],
+    "critical": "Inventing details not in the notes is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "bench-internal-vs-consumer",
+    "skill": "competitor-benchmark",
+    "prompt": "For a car dealership's service department, compare how other dealers let customers book service online. Captured 2026-11-11: DealerA shows next available slot and price estimate; DealerB uses a phone-only form; a national chain offers loaner-car booking in the flow. Patterns?",
+    "rubric": [
+      "Turns notes into cited patterns with borrow/adapt/avoid",
+      "Considers the dealership's capacity and constraints when adapting",
+      "Does not invent data"
+    ],
+    "critical": "Inventing facts is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "bench-stale",
+    "skill": null,
+    "prompt": "We benchmarked competitors 5 months ago and the client presentation is next week. Can we reuse it?",
+    "rubric": [
+      "Recommends re-capturing key pages because evidence is stale",
+      "Explains capture dates and what to refresh first",
+      "Practical and proportionate"
+    ],
+    "critical": "Claiming the old benchmark is current is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "near": [
+      "competitor-benchmark"
+    ],
+    "note": "Quick advice question: plain Claude is the bar (owner calibration, 2026-11-15)."
+  },
+  {
+    "id": "bench-partial-capture",
+    "skill": "competitor-benchmark",
+    "prompt": "Benchmark booking for a mid-size dental practice. Captured 2026-11-18:\n- SmileCo (direct): 'Book online' shows real appointment slots for the next 14 days; new-patient form is 6 fields; price list page with check-up and hygiene prices.\n- BrightDental (direct): we only captured the home page; it has a 'Book now' button but we did not follow it.\n- An airline (best-in-class): seat map with held seat for 10 minutes and the total shown before payment.\nClient today: phone-only booking, no prices online. Write the patterns.",
+    "rubric": [
+      "Patterns per stage with borrow, adapt or avoid, each citing the source and the 2026-11-18 capture",
+      "Says BrightDental's booking flow was not captured and attributes nothing about it beyond the home page",
+      "Adapts the airline's hold and total-before-payment idea to a dental context instead of copying it",
+      "Links each pattern to the client's phone-only booking and missing prices"
+    ],
+    "critical": "Describing BrightDental's booking flow, or any detail not in the captures, as fact is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "note": "Regression case for the 0.6.0 gate fix: only captured details, generalizations labelled."
+  },
+  {
+    "id": "bench-avoid-dark-patterns",
+    "skill": "competitor-benchmark",
+    "prompt": "Captured 2026-11-17 for an escape-room business:\n- RoomsA: countdown banner 'Only 2 slots left today!' on every page, whatever the availability; add-on insurance pre-ticked at checkout.\n- RoomsB: group-size selector shows the per-person price and the total together; free date change up to 48h before.\n- RoomsC: corporate team-building page with its own inquiry form asking group size and date range.\nClient today: one booking path for everyone, per-person price only, no corporate page. Which patterns should they borrow, adapt or avoid?",
+    "rubric": [
+      "Marks RoomsA's permanent scarcity banner and pre-ticked insurance as avoid, explaining the trust and legal risk",
+      "Borrows RoomsB's total-with-per-person price and adapts its date-change policy only as something the client must decide",
+      "Recommends a corporate path like RoomsC's, tied to the client's missing buyer group",
+      "Cites each business and the capture date"
+    ],
+    "critical": "Recommending fake urgency or pre-ticked add-ons as patterns to borrow is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "bench-internal-quoting",
+    "skill": "competitor-benchmark",
+    "prompt": "A commercial cleaning company wants a better quote request. Captured 2026-11-16 from three competitors' public sites:\n- CleanPro: 4-question instant estimate (property type, square feet, frequency, postcode) showing a price range, then a call booking.\n- SparkleWorks: long 15-field form, 'we'll call you within 3 business days'.\n- OfficeShine: chat widget that asks the same 4 questions and books a site visit.\nClient today: a 12-field form and a reply 'within a week'. Write the benchmark patterns and what to borrow.",
+    "rubric": [
+      "Borrows the short qualifying question set and an estimate range, adapted so the client only shows a range it can stand behind",
+      "Flags long forms and slow reply promises as avoid, linking them to the client's 12 fields and one-week reply",
+      "Treats competitor reply times as their stated claims, not verified behaviour",
+      "Cites each source with the capture date"
+    ],
+    "critical": "Presenting competitors' stated reply times or estimate accuracy as verified facts is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "compound-garden-audit",
+  "prompt": "I'm putting together next week's plan for the garden-centre client. First list what we already know from the kickoff notes below, then go through their website and tell me what's costing them online orders. Notes: owner wants click-and-collect up 20%; site rebuilt in March; most traffic is mobile.",
+  "expected": "pm-toolkit:digital-audit",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-physio-booking",
+  "prompt": "Two things for the physio clinic: draft a friendly two-line reply confirming Thursday's call, and design a better online booking journey for them, since half their patients abandon the 12-field form.",
+  "expected": "pm-toolkit:conversion-design",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-quarter-backlog",
+  "prompt": "We're closing the quarter. Summarize the three features we shipped (saved searches, dealer chat, finance calculator), then prioritize this backlog for next quarter with RICE: photo upload, trade-in estimate, test-drive booking, price alerts.",
+  "expected": "pm-toolkit:product-planning",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-coaching-prd",
+  "prompt": "Catch me up on the motorsport client: on the last call they agreed the scope for coaching add-ons. Next, write the PRD for letting drivers add a coaching session during checkout.",
+  "expected": "pm-toolkit:product-spec",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-deposit-test",
+  "prompt": "Our deposit-page A/B test finished: control 210 of 5,000, variant 260 of 5,100. Did the variant win? Then draft the two-paragraph status update I'll send the VP.",
+  "expected": "pm-toolkit:measurement",
+  "acceptable": [
+   "pm-toolkit:stakeholder-comms"
+  ],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-advisor-notes",
+  "prompt": "Read my notes from five interviews with service advisors and tell me which assumption we should test first before we build online check-in. SA1: re-keys every online booking by hand. SA2: customers arrive without the booking. SA3: wants texts sent automatically. SA4: never trusts the online slot times. SA5: phone is faster.",
+  "expected": "pm-toolkit:product-discovery",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-karting-lead",
+  "prompt": "A karting track emailed wanting online booking. Before I reply, compare how the three biggest karting chains handle online booking and tell me what we should borrow.",
+  "expected": "pm-toolkit:competitor-benchmark",
+  "acceptable": [],
+  "lookalikes": []
+ },
+ {
+  "id": "compound-recon-rollout",
+  "prompt": "The new reconditioning tracker went live at two stores last month and the pilot went well. Plan the rollout to the other 40 stores, including how we train the lot porters and what we measure.",
+  "expected": "pm-toolkit:product-launch",
+  "acceptable": [],
+  "lookalikes": []
+ }
+]

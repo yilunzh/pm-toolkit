@@ -1,0 +1,468 @@
+[
+ {
+  "id": "copy-tighten",
+  "prompt": "Tighten this homepage paragraph so it reads less like marketing fluff: \"We leverage cutting-edge solutions to empower businesses on their digital journey.\"",
+  "expected": "pm-toolkit:copy-reviewer",
+  "lookalikes": []
+ },
+ {
+  "id": "strategy-pricing",
+  "prompt": "Should we price our extended service plans as one flat fee or by mileage band? Help me decide.",
+  "expected": "pm-toolkit:business-strategy-copilot",
+  "lookalikes": []
+ },
+ {
+  "id": "none-code",
+  "prompt": "Why does my React useEffect re-render forever when it sets state that is also in its dependency array?",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "none-fact",
+  "prompt": "What does HTTP status code 409 mean?",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "seo-technical",
+  "prompt": "Check my site for crawlability and indexing problems: robots.txt, sitemap and canonical tags.",
+  "expected": "seo:seo-technical",
+  "lookalikes": []
+ },
+ {
+  "id": "audit-site",
+  "prompt": "Audit our tour-booking website and tell me what is hurting conversions, with evidence.",
+  "expected": "pm-toolkit:digital-audit",
+  "lookalikes": [
+   "seo:seo-audit"
+  ]
+ },
+ {
+  "id": "seo-audit-not-cro",
+  "prompt": "Run a full SEO audit of our site: crawlability, schema, Core Web Vitals and on-page SEO.",
+  "expected": "seo:seo-audit",
+  "lookalikes": [
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "process-audit",
+  "prompt": "Our dispatchers assign jobs on a whiteboard and text technicians. Map where time and errors are lost.",
+  "expected": "pm-toolkit:process-audit",
+  "lookalikes": [
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "benchmark",
+  "prompt": "How do the best tour operators handle online booking? Compare five and tell us what to borrow.",
+  "expected": "pm-toolkit:competitor-benchmark",
+  "lookalikes": [
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "selection",
+  "prompt": "Should we buy an off-the-shelf field-service app or build our own dispatch tool?",
+  "expected": "pm-toolkit:software-selection",
+  "lookalikes": [
+   "pm-toolkit:competitor-benchmark"
+  ]
+ },
+ {
+  "id": "strategy-not-roadmap",
+  "prompt": "Should our used-car stores focus on budget cars or certified cars? Recommend one.",
+  "expected": "pm-toolkit:business-strategy-copilot",
+  "lookalikes": []
+ },
+ {
+  "id": "sow",
+  "prompt": "Draft the statement of work for the Shopify migration we scoped: deliverables, exclusions, milestones.",
+  "expected": "pm-toolkit:proposal-sow",
+  "lookalikes": []
+ },
+ {
+  "id": "conversion-design",
+  "prompt": "Redesign our tour booking flow to reduce drop-off between date selection and payment.",
+  "expected": "pm-toolkit:conversion-design",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer",
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "copy-not-design",
+  "prompt": "Rewrite this button label and headline so they are clearer: \"Submit\" / \"Experiences Await\".",
+  "expected": "pm-toolkit:copy-reviewer",
+  "lookalikes": [
+   "pm-toolkit:conversion-design"
+  ]
+ },
+ {
+  "id": "ai-feature",
+  "prompt": "A dental practice wants an AI chatbot that answers patient questions and books appointments. How do we design and evaluate it?",
+  "expected": "pm-toolkit:ai-feature-design",
+  "lookalikes": [
+   "pm-toolkit:internal-tool-design"
+  ]
+ },
+ {
+  "id": "internal-tool",
+  "prompt": "Design the workflow and screens for a technician job app: assignment, status updates and photos.",
+  "expected": "pm-toolkit:internal-tool-design",
+  "lookalikes": [
+   "pm-toolkit:conversion-design"
+  ]
+ },
+ {
+  "id": "measurement",
+  "prompt": "How many visitors do we need to detect a lift from 2% to 3% conversion, and how should we track it?",
+  "expected": "pm-toolkit:measurement",
+  "lookalikes": []
+ },
+ {
+  "id": "release",
+  "prompt": "Here is the QA evidence for the booking release. Is it ready to go live?",
+  "expected": "pm-toolkit:build-release",
+  "lookalikes": []
+ },
+ {
+  "id": "measurement-readout",
+  "prompt": "Our A/B test ended: control 98 of 4,120, variant 121 of 4,090. Did the variant win?",
+  "expected": "pm-toolkit:measurement",
+  "lookalikes": [
+   "pm-toolkit:business-strategy-copilot"
+  ]
+ },
+ {
+  "id": "release-incident",
+  "prompt": "Customers were double-charged overnight on the store I built. What do I do first?",
+  "expected": "pm-toolkit:build-release",
+  "lookalikes": []
+ },
+ {
+  "id": "copy-email-rewrite",
+  "prompt": "Rewrite this email to a client so it's shorter and less stiff: 'Dear Sir/Madam, I am writing to inform you that the project deliverables will be subject to a delay owing to unforeseen circumstances.'",
+  "expected": "pm-toolkit:copy-reviewer",
+  "lookalikes": []
+ },
+ {
+  "id": "copy-voice",
+  "prompt": "Make this LinkedIn post sound like me and not like AI: 'In today's fast-paced digital landscape, leveraging synergies is more crucial than ever.'",
+  "expected": "pm-toolkit:copy-reviewer",
+  "lookalikes": []
+ },
+ {
+  "id": "strategy-hire",
+  "prompt": "Should we build our own appraisal tool or buy one from a vendor? Help me decide.",
+  "expected": "pm-toolkit:business-strategy-copilot",
+  "lookalikes": []
+ },
+ {
+  "id": "strategy-expand",
+  "prompt": "We're considering a second bakery location versus expanding wholesale. Compare the options and recommend one.",
+  "expected": "pm-toolkit:business-strategy-copilot",
+  "lookalikes": []
+ },
+ {
+  "id": "release-tonight",
+  "prompt": "Client wants the refund window changed from 48h to 24h and pushed live tonight. What's the plan?",
+  "expected": "pm-toolkit:build-release",
+  "lookalikes": []
+ },
+ {
+  "id": "measure-kpi",
+  "prompt": "Set up a KPI tree and the baselines we need for a plumbing company's website and phone bookings.",
+  "expected": "pm-toolkit:measurement",
+  "lookalikes": []
+ },
+ {
+  "id": "none-recipe",
+  "prompt": "Give me a quick banana bread recipe.",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "none-translate",
+  "prompt": "Translate 'see you tomorrow' into Spanish.",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "none-math",
+  "prompt": "What's 15% of 240?",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "audit-why-no-orders",
+  "prompt": "Online orders on our garden centre's website have dropped since the redesign. Can you go through the site and find what's putting people off?",
+  "expected": "pm-toolkit:digital-audit",
+  "lookalikes": [
+   "seo:seo-audit"
+  ]
+ },
+ {
+  "id": "audit-checkout",
+  "prompt": "Review our checkout flow and tell me what's losing us sales.",
+  "expected": "pm-toolkit:digital-audit",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "bench-best-booking",
+  "prompt": "Which businesses have the best online booking for appointments, and what could our physio clinic learn from them?",
+  "expected": "pm-toolkit:competitor-benchmark",
+  "lookalikes": [
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "bench-compare-us",
+  "prompt": "Compare our booking flow with our three closest competitors and tell me what they do better.",
+  "expected": "pm-toolkit:competitor-benchmark",
+  "lookalikes": [
+   "pm-toolkit:digital-audit"
+  ]
+ },
+ {
+  "id": "none-match-claim",
+  "prompt": "A competitor says they're 'rated #1 in the region'. Should we say something similar on our site?",
+  "expected": null,
+  "lookalikes": [
+   "pm-toolkit:competitor-benchmark",
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "none-which-first",
+  "prompt": "We can afford one project this quarter: showing prices earlier, or a new booking engine. Which should we do first?",
+  "expected": null,
+  "lookalikes": [
+   "pm-toolkit:business-strategy-copilot"
+  ],
+  "acceptable": [
+   "pm-toolkit:business-strategy-copilot"
+  ],
+  "note": "A decision between two options is business-strategy-copilot territory; the narrowed roadmap skill must not trigger."
+ },
+ {
+  "id": "none-reuse-research",
+  "prompt": "We researched competitors five months ago. Is that still OK to use in next week's client presentation?",
+  "expected": null,
+  "lookalikes": [
+   "pm-toolkit:competitor-benchmark"
+  ]
+ },
+ {
+  "id": "none-add-claim-deck",
+  "prompt": "The client wants '+25% conversions' on the readout deck, but we have no baseline. Should we include it?",
+  "expected": null,
+  "lookalikes": []
+ },
+ {
+  "id": "conversion-design-opportunity",
+  "prompt": "Here's O-003 from the roadmap: make the quote request easier for homeowners. Design it and give me a clickable prototype I can show the client.",
+  "expected": "pm-toolkit:conversion-design",
+  "lookalikes": []
+ },
+ {
+  "id": "conversion-design-standalone",
+  "prompt": "Our clinic's appointment form has 13 fields and most people never finish booking. Design a better booking journey for us.",
+  "expected": "pm-toolkit:conversion-design",
+  "lookalikes": [
+   "pm-toolkit:digital-audit",
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "audit-not-design",
+  "prompt": "Before we redesign anything, find out why visitors to our bakery site aren't ordering.",
+  "expected": "pm-toolkit:digital-audit",
+  "lookalikes": [
+   "pm-toolkit:conversion-design"
+  ]
+ },
+ {
+  "id": "discovery-plan",
+  "prompt": "Plan customer interviews to find out why buyers who start a deal online don't finish it.",
+  "expected": "pm-toolkit:product-discovery",
+  "lookalikes": [
+   "pm-toolkit:digital-audit",
+   "pm-toolkit:measurement"
+  ]
+ },
+ {
+  "id": "discovery-synthesis",
+  "prompt": "Pull the themes out of my interview notes with service advisors and tell me what we should test first.\nSA1: re-keys every online appointment into the DMS by hand.\nSA2: 'Half the online bookings don't say what's wrong with the car.'\nSA3: calls customers back to confirm because online bookings no-show.\nSA4: re-keys online bookings too; prints them each morning.\nSA5: 'I never know if the loaner is free when they book online.'",
+  "expected": "pm-toolkit:product-discovery",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "discovery-validate",
+  "prompt": "Before we build a trade-in guarantee, how do we check that buyers actually want it?",
+  "expected": "pm-toolkit:product-discovery",
+  "lookalikes": [
+   "pm-toolkit:business-strategy-copilot"
+  ]
+ },
+ {
+  "id": "spec-prd",
+  "prompt": "Write the PRD for letting buyers reserve a used car online with a refundable deposit.",
+  "expected": "pm-toolkit:product-spec",
+  "lookalikes": [
+   "pm-toolkit:conversion-design",
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "spec-stories",
+  "prompt": "Turn this feature idea into user stories with acceptance criteria: service customers get a text with a link to approve extra repairs.",
+  "expected": "pm-toolkit:product-spec",
+  "lookalikes": [
+   "pm-toolkit:internal-tool-design"
+  ]
+ },
+ {
+  "id": "spec-review",
+  "prompt": "Review my PRD before engineering review. What edge cases and requirements am I missing?",
+  "expected": "pm-toolkit:product-spec",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "copy-prd-wording",
+  "prompt": "Tighten the wording of this PRD intro paragraph; it rambles.",
+  "expected": "pm-toolkit:copy-reviewer",
+  "lookalikes": [
+   "pm-toolkit:product-spec"
+  ]
+ },
+ {
+  "id": "planning-roadmap",
+  "prompt": "Build my team's Q2 roadmap from these eight initiatives and our capacity of four engineers.",
+  "expected": "pm-toolkit:product-planning",
+  "lookalikes": []
+ },
+ {
+  "id": "planning-okrs",
+  "prompt": "Write OKRs for my digital retail product team for next quarter.",
+  "expected": "pm-toolkit:product-planning",
+  "lookalikes": [
+   "pm-toolkit:measurement",
+   "pm-toolkit:business-strategy-copilot"
+  ]
+ },
+ {
+  "id": "planning-backlog",
+  "prompt": "Prioritize this backlog with RICE and tell me what to cut.",
+  "expected": "pm-toolkit:product-planning",
+  "lookalikes": []
+ },
+ {
+  "id": "comms-status",
+  "prompt": "Write my weekly status update to the VP: the integration is late and we need a decision on launching without it.",
+  "expected": "pm-toolkit:stakeholder-comms",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "comms-memo",
+  "prompt": "Write up the decision memo for the COO: we need her call on whether online trade-in offers become guaranteed. Here are the options and what we know.",
+  "expected": "pm-toolkit:stakeholder-comms",
+  "lookalikes": [
+   "pm-toolkit:business-strategy-copilot"
+  ],
+  "acceptable": [
+   "pm-toolkit:business-strategy-copilot"
+  ]
+ },
+ {
+  "id": "comms-escalate",
+  "prompt": "Another team keeps missing their dependency dates and it's blocking our launch. How do I escalate this?",
+  "expected": "pm-toolkit:stakeholder-comms",
+  "lookalikes": []
+ },
+ {
+  "id": "launch-rollout",
+  "prompt": "Plan the rollout of our new appraisal app to 250 stores, starting with a pilot.",
+  "expected": "pm-toolkit:product-launch",
+  "lookalikes": [
+   "pm-toolkit:build-release"
+  ]
+ },
+ {
+  "id": "launch-adoption",
+  "prompt": "Store staff aren't using the new tool we launched; most still use the old spreadsheet. What do we do?",
+  "expected": "pm-toolkit:product-launch",
+  "lookalikes": [
+   "pm-toolkit:measurement"
+  ]
+ },
+ {
+  "id": "launch-readiness",
+  "prompt": "Are we ready to launch online service booking to all stores next week? Here's the status of training, legal review and support.",
+  "expected": "pm-toolkit:product-launch",
+  "lookalikes": [
+   "pm-toolkit:build-release"
+  ]
+ },
+ {
+  "id": "release-not-launch",
+  "prompt": "The release candidate for the checkout fix passed staging. Is the build ready to deploy to production, and what's the rollback?",
+  "expected": "pm-toolkit:build-release",
+  "lookalikes": [
+   "pm-toolkit:product-launch"
+  ]
+ },
+ {
+  "id": "internal-tool-appraisal",
+  "prompt": "Redesign our used-car appraisal tool: appraisers on the lot, managers setting the number, no more double entry into the DMS.",
+  "expected": "pm-toolkit:internal-tool-design",
+  "lookalikes": [
+   "pm-toolkit:conversion-design",
+   "pm-toolkit:product-spec"
+  ],
+  "acceptable": [
+   "pm-toolkit:industry-auto-retail"
+  ]
+ },
+ {
+  "id": "internal-tool-recon",
+  "prompt": "Design a tool for tracking cars through reconditioning, from acquisition to front-line ready.",
+  "expected": "pm-toolkit:internal-tool-design",
+  "lookalikes": [
+   "pm-toolkit:product-spec"
+  ],
+  "acceptable": [
+   "pm-toolkit:industry-auto-retail"
+  ]
+ },
+ {
+  "id": "auto-journey",
+  "prompt": "I'm new to car dealerships. How do dealerships make money, and what does F&I do?",
+  "expected": "pm-toolkit:industry-auto-retail",
+  "lookalikes": [
+   "pm-toolkit:business-strategy-copilot"
+  ]
+ },
+ {
+  "id": "auto-payment-ad",
+  "prompt": "Can our used-car pages advertise a monthly payment in large type? What do we need to show with it?",
+  "expected": "pm-toolkit:industry-auto-retail",
+  "lookalikes": [
+   "pm-toolkit:copy-reviewer"
+  ]
+ },
+ {
+  "id": "auto-systems",
+  "prompt": "What's a DMS versus a dealer CRM, and which one owns the deal data?",
+  "expected": "pm-toolkit:industry-auto-retail",
+  "lookalikes": []
+ }
+]

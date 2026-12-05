@@ -1,0 +1,58 @@
+{
+  "$id": "vendors",
+  "title": "Software selection, build vs buy (02-benchmark/vendors.json)",
+  "type": "object",
+  "required": ["schema_version", "stamp", "criteria", "options"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "stamp": {"$ref": "common#/$defs/stamp"},
+    "criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "weight"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^CR-\\d{2,}$"},
+          "name": {"type": "string"},
+          "weight": {"type": "number"},
+          "must_have": {"type": "boolean"}
+        }
+      }
+    },
+    "options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "type", "scores", "total_cost", "evidence"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^V-\\d{3,}$"},
+          "name": {"type": "string"},
+          "type": {"enum": ["saas", "build", "extend-existing", "hybrid", "do-nothing"]},
+          "scores": {"type": "object", "description": "criterion id -> score 0-5"},
+          "total_cost": {
+            "type": "object",
+            "required": ["amount", "currency", "period", "assumptions"],
+            "properties": {
+              "amount": {"type": ["number", "null"]},
+              "currency": {"type": "string"},
+              "period": {"type": "string"},
+              "assumptions": {"type": "array", "items": {"type": "string"}}
+            }
+          },
+          "evidence": {"type": "array", "items": {"$ref": "common#/$defs/evidence"}},
+          "risks": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "recommendation": {
+      "type": ["object", "null"],
+      "required": ["option_id", "rationale"],
+      "properties": {
+        "option_id": {"type": "string", "pattern": "^V-\\d{3,}$"},
+        "rationale": {"type": "string"}
+      }
+    }
+  }
+}

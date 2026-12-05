@@ -1,0 +1,3 @@
+{"schema_version":1,"stamp":{"plugin_version":"pm-toolkit@0.3.1","skill":"measurement","skill_sha256":"unknown","produced_at":"2026-11-14"},"north_star":"K-001","metrics":[
+ {"id":"K-001","name":"Paid bookings per month","definition":"Completed paid bookings, deduplicated by transaction id","parent":null,"source":"Stripe export","baseline":{"value":120,"unit":"bookings","denominator":null,"period_start":"2026-08-01","period_end":"2026-10-31","evidence":{"type":"export","ref":"exports/stripe-aug-oct.csv","captured_at":"2026-11-10"}},"gap":null},
+ {"id":"K-002","name":"Booking conversion rate","definition":"Paid bookings / sessions reaching tour pages","parent":"K-001","source":"GA4 + Stripe","baseline":null,"gap":"Cross-domain tracking missing on booking widget"}]}

@@ -1,0 +1,162 @@
+{
+ "## Evidence checks": {
+  "guard": {
+   "kind": "check",
+   "ref": "evidence_check.py"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py, stamp.py, validate_artifacts.py"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## Sample size": {
+  "guard": {
+   "kind": "check",
+   "ref": "sample_size.py"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "## What to produce": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "measure-kpi-tree"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Attribution and tracking:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Before calling a result,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Downstream:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**For an executive audience,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**In the answer,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**KPI tree**": {
+  "guard": {
+   "kind": "eval-likely",
+   "ref": "measure-kpi-tree"
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Log the run.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "66a4bd2",
+   "reason": "0.11.0: run log, host on stamps, weekly review shadow run, eval coverage (#23)"
+  }
+ },
+ "**Measurement plan**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Results**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "98613c2",
+   "reason": "Split software-delivery-agency into engagement-lead, build-release, measurement and industry-motorsport (0.5.0)"
+  }
+ },
+ "**Then ask why.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Who was compared:**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ }
+}

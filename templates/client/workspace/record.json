@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "client_id": "replace-me",
+  "business_name": null,
+  "industry": null,
+  "region": null,
+  "website": null,
+  "tracks": [
+    "consumer"
+  ],
+  "stage": "qualify",
+  "standalone": false,
+  "scope": {
+    "requested_outcome": null,
+    "included": [],
+    "excluded": []
+  },
+  "learning_consent": "no-client-information",
+  "authorizations": [],
+  "access_references": [],
+  "surfaces": [],
+  "release_id": null,
+  "evidence": {},
+  "decisions": [],
+  "stamps": [],
+  "next_action": "Confirm scope, tracks and learning_consent with the owner.",
+  "review_page_url": null
+}

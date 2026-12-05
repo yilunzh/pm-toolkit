@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "triggers": [
+  "is the build ready to go live",
+  "push it live tonight",
+  "release go no-go",
+  "rollback plan for the release",
+  "production incident",
+  "deploy to production",
+  "acceptance testing for the build",
+  "urgent change to production"
+ ],
+ "items": [
+  {
+   "id": "evidence-check",
+   "kind": "check_passed",
+   "script": "evidence_check.py",
+   "when": "client_repo",
+   "if_written": "workspace/record.json",
+   "fix": "run python3 shared/scripts/evidence_check.py workspace/record.json --stage release"
+  },
+  {
+   "id": "run-logged",
+   "kind": "run_logged",
+   "when": "client_repo"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

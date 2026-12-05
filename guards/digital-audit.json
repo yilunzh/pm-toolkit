@@ -1,0 +1,252 @@
+{
+ "## Outputs": {
+  "guard": {
+   "kind": "check",
+   "ref": "validate_artifacts.py"
+  },
+  "origin": {
+   "commit": "c85addd",
+   "reason": "digital-audit 0.7.0: rebuild around the owner's conversion-audit playbook"
+  }
+ },
+ "## Pass 1. Buyer map": {
+  "guard": {
+   "kind": "ablation",
+   "ref": "2026-11-23: restoring passes 1 and 6 recovered 10 points of held-out expert coverage (4 runs, partial)"
+  },
+  "origin": {
+   "commit": "c85addd",
+   "reason": "digital-audit 0.7.0: rebuild around the owner's conversion-audit playbook"
+  }
+ },
+ "## Pass 2. First screens": {
+  "guard": {
+   "kind": "check",
+   "ref": "capture.py, render_check.py"
+  },
+  "origin": {
+   "commit": "ba66166",
+   "reason": "digital-audit 0.7.1: required worksheet per pass, first-screen verdicts, flow testing"
+  }
+ },
+ "## Pass 3. Run the flow": {
+  "guard": {
+   "kind": "eval",
+   "ref": "kayak-real-audit recall (planted defects)"
+  },
+  "origin": {
+   "commit": "03865e1",
+   "reason": "Phase 3: digital-audit, competitor-benchmark, opportunity-roadmap, client-deliverables (0.6.0)"
+  }
+ },
+ "## Pass 4. Journeys per buyer": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "ba66166",
+   "reason": "digital-audit 0.7.1: required worksheet per pass, first-screen verdicts, flow testing"
+  }
+ },
+ "## Pass 4b. Proposition verdicts": {
+  "guard": {
+   "kind": "eval",
+   "ref": "audit-proposition; expert coverage rose with 0.7.2 (scorecard)"
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "## Pass 5. Facts and freshness": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "ba66166",
+   "reason": "digital-audit 0.7.1: required worksheet per pass, first-screen verdicts, flow testing"
+  }
+ },
+ "## Pass 6. Competitive benchmark and market position": {
+  "guard": {
+   "kind": "check",
+   "ref": "capture.py, worksheet_check.py"
+  },
+  "origin": {
+   "commit": "2c5b246",
+   "reason": "digital-audit 0.7.3: competitive benchmarking in the audit"
+  }
+ },
+ "## Pass 7. Themes and review": {
+  "guard": {
+   "kind": "ablation",
+   "ref": "2026-11-23: removing the review checklist cut held-out expert coverage from 0.73 to 0.50 (8 runs each)"
+  },
+  "origin": {
+   "commit": "ba66166",
+   "reason": "digital-audit 0.7.1: required worksheet per pass, first-screen verdicts, flow testing"
+  }
+ },
+ "## Rules": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "03865e1",
+   "reason": "Phase 3: digital-audit, competitor-benchmark, opportunity-roadmap, client-deliverables (0.6.0)"
+  }
+ },
+ "**Absent from what you saw isn't absent from the site.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "eebe434",
+   "reason": "0.10.0: product-management skills and a writing pipeline that enforces the house standard (#22)"
+  }
+ },
+ "**Choosing made easy?**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Deletion candidates.**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "120d2d1",
+   "reason": "0.8.0: shared Algorithm standard (question, delete, simplify, accelerate, automate) (#18)"
+  }
+ },
+ "**Distinctive?**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Every buyer group marked \"no\" or \"partly\" in pass 1**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Every proposition verdict that failed in pass 4b**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Follow-up log.**": {
+  "guard": {
+   "kind": "eval",
+   "ref": "audit-follow-up, audit-follow-up-unauthorized"
+  },
+  "origin": {
+   "commit": "53ca74a",
+   "reason": "digital-audit: prune restated text, enforce the competitor benchmark with a check (#27)"
+  }
+ },
+ "**Lessons.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "contract_stop.py (lessons_reviewed), lessons.py"
+  },
+  "origin": {
+   "commit": "5ebbd4a",
+   "reason": "Lesson capture: per-turn lessons review and the lessons script"
+  }
+ },
+ "**Log the run.**": {
+  "guard": {
+   "kind": "check",
+   "ref": "log_run.py"
+  },
+  "origin": {
+   "commit": "66a4bd2",
+   "reason": "0.11.0: run log, host on stamps, weekly review shadow run, eval coverage (#23)"
+  }
+ },
+ "**Objections answered before booking?**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Proof where people decide?**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**Sells the experience?**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**The concrete problems from passes 2, 3 and 5**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "5027f89",
+   "reason": "digital-audit 0.7.2: proposition verdicts; themes must carry buyer-path gaps and failed verdicts"
+  }
+ },
+ "**`findings.json`**": {
+  "guard": {
+   "kind": "check",
+   "ref": "validate_artifacts.py"
+  },
+  "origin": {
+   "commit": "03865e1",
+   "reason": "Phase 3: digital-audit, competitor-benchmark, opportunity-roadmap, client-deliverables (0.6.0)"
+  }
+ },
+ "**`owner-summary.md`,**": {
+  "guard": {
+   "kind": "none",
+   "ref": ""
+  },
+  "origin": {
+   "commit": "ba66166",
+   "reason": "digital-audit 0.7.1: required worksheet per pass, first-screen verdicts, flow testing"
+  }
+ }
+}

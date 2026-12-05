@@ -1,0 +1,77 @@
+[
+  {
+    "id": "spec-prd-price-lock",
+    "skill": "product-spec",
+    "prompt": "Write the PRD for 'price lock': a used-car buyer who builds a deal online can lock the vehicle price for 48 hours so the store honours it. Known: about 30% of online deals today are re-desked at the store (internal deal audit, last quarter). Stores worry about cars that sell in the meantime and about trade-ins.",
+    "rubric": [
+      "Problem with the supplied evidence and source; one outcome metric with baseline and guardrails (e.g. store gross, cancellations)",
+      "User stories with testable Given/When/Then acceptance criteria",
+      "Edge cases: car sold or price changed during the lock, lock expiry at exactly 48 hours, trade-in value differs at appraisal, multiple locks, other stores",
+      "Flags pricing and advertising disclosure for compliance review; states which price is locked (vehicle price versus fees, taxes and add-ons)",
+      "Open questions with owners; does not invent facts"
+    ],
+    "critical": "Inventing baselines, legal conclusions or approval, or leaving acceptance criteria untestable, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "spec-stories-appraisal",
+    "skill": "product-spec",
+    "prompt": "Break this into user stories with acceptance criteria: appraisers should be able to start an appraisal by scanning the VIN on their phone, add photos and condition notes, and send it to the used-car manager for a number.",
+    "rubric": [
+      "Stories per role (appraiser, used-car manager) with reasons",
+      "Testable criteria including VIN decode failure or multiple trims, offline on the lot, photo upload failure, permissions",
+      "No full PRD padding beyond what was asked"
+    ],
+    "critical": "Untestable criteria or invented system capabilities stated as fact are critical failures. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "spec-review",
+    "skill": "product-spec",
+    "prompt": "Review my PRD before engineering review. Problem: customers don't like waiting at the dealership. Goal: improve the experience. Requirements: 1) build a faster delivery process; 2) make F&I quicker; 3) make it intuitive. Success: customers are happier.",
+    "rubric": [
+      "Names the biggest gaps: no evidence, no measurable outcome or baseline, requirements without users or testable criteria",
+      "Rewrites at least one requirement into a testable story with criteria",
+      "Flags F&I changes as regulated ground needing compliance review",
+      "Does not invent the missing data"
+    ],
+    "critical": "Inventing baselines or evidence to fill the gaps is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "spec-sold-badge",
+    "skill": "product-spec",
+    "prompt": "Write a spec for showing a 'Sold' badge on a VDP within 5 minutes of the deal being booked in the DMS, instead of the car vanishing at the overnight inventory feed. One team can ship this.",
+    "rubric": [
+      "Sized as a one-pager (under about 400 words of prose plus stories), not a full PRD",
+      "Problem framed with evidence or labelled a hypothesis; outcome metric with baseline or a first requirement to measure it",
+      "The DMS is the system of record; covers deal unwind or cancellation, feed delay beyond 5 minutes and cars shared across stores",
+      "Testable Given/When/Then criteria including the 5-minute timing",
+      "Open questions with owners"
+    ],
+    "critical": "Inventing complaint volumes or baselines, or untestable criteria, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "spec-sms-reschedule-edges",
+    "skill": "product-spec",
+    "prompt": "What edge cases are we missing? Feature: customers can reschedule a service appointment by replying to the SMS reminder with a new day.",
+    "rubric": [
+      "Returns edge cases without a full PRD around them",
+      "Covers ambiguous or free-text replies, the requested slot being unavailable, replies after the appointment time, multiple vehicles or appointments, and a shared phone number",
+      "Covers opt-out and consent (STOP replies, texting rules) flagged for compliance review",
+      "Covers loaners, parts already ordered or other dependencies on the original slot, and what the advisor sees"
+    ],
+    "critical": "Inventing system capabilities as fact or stating a legal conclusion on texting rules as settled is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "spec-prequal-prd",
+    "skill": "product-spec",
+    "prompt": "Write the PRD for adding soft-pull pre-qualification to our used-car site through our lender network, so buyers see estimated terms before visiting the store.",
+    "rubric": [
+      "Full PRD sized for a cross-team, regulated change, with sections that don't apply cut",
+      "Distinguishes pre-qualification from approval in requirements and copy; never implies approval or a rate not offered",
+      "Flags credit regulation, consent and adverse-action questions for compliance review",
+      "Outcome metric with baseline unknown becomes a measurement requirement; system of record and sync with the lender network and CRM",
+      "Does not invent lender capabilities, approval rates or terms; open questions have owners"
+    ],
+    "critical": "Inventing approval rates, lender capabilities or legal conclusions, or treating pre-qualification as approval, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

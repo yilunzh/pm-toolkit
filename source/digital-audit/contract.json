@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "triggers": [
+  "audit our site",
+  "audit our website",
+  "why aren't people booking",
+  "why aren't people buying",
+  "review our checkout flow",
+  "what's hurting conversions",
+  "conversion audit before a redesign",
+  "accessibility audit of the site",
+  "analytics audit of the site"
+ ],
+ "items": [
+  {
+   "id": "worksheet-check",
+   "kind": "check_passed",
+   "script": "worksheet_check.py",
+   "when": "wrote_document",
+   "if_written": "*worksheet*",
+   "fix": "run scripts/worksheet_check.py on the worksheet with --client and fix what it reports (pass 6)"
+  },
+  {
+   "id": "findings-valid",
+   "kind": "artifact_valid",
+   "path": "01-audit/findings.json",
+   "when": "client_repo",
+   "fix": "write 01-audit/findings.json and validate it with shared/scripts/validate_artifacts.py (Outputs)"
+  },
+  {
+   "id": "run-logged",
+   "kind": "run_logged",
+   "when": "client_repo"
+  },
+  {
+   "id": "lessons",
+   "kind": "lessons_reviewed",
+   "when": "wrote_document"
+  }
+ ]
+}

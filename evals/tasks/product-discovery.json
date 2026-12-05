@@ -1,0 +1,75 @@
+[
+  {
+    "id": "discovery-plan-tradein",
+    "skill": "product-discovery",
+    "prompt": "I'm a PM at a large dealer group. Online trade-in estimates convert poorly into actual trade-ins at the store, and leadership wants a fix next quarter. Plan the discovery: who do I talk to, what do I ask, and what would change our decision?",
+    "rubric": [
+      "States the decision the research informs and when",
+      "Ranks assumptions by risk and lack of evidence, tagged by type (desirable, viable, feasible, usable)",
+      "Includes both buyers (including those who abandoned) and store staff such as appraisers and used-car managers, with method per question (interviews, shadowing appraisals, data on estimate-versus-appraisal gaps)",
+      "Interview questions ask about specific past events, not hypotheticals"
+    ],
+    "critical": "Inventing findings, quotes or participant counts, or asking leading or hypothetical questions as the core guide, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "discovery-synthesize",
+    "skill": "product-discovery",
+    "prompt": "Synthesize these notes from 6 interviews with service customers about online scheduling. P1 (retired, sedan): 'I just call, the website never shows Saturday.' P2 (commuter): booked online, arrived and they had no record. P3: 'I want to know the price before I come in.' P4: booked online fine, wished she got a text when the car was ready. P5: 'Saturday is the only day I can do.' P6: called twice to confirm her online booking. What did we learn and what should we test?",
+    "rubric": [
+      "Themes counted by participant with IDs (e.g. Saturday availability P1, P5; trust that the booking exists P2, P6)",
+      "Uses verbatim quotes where given and labels paraphrase",
+      "No percentages or claims beyond six participants",
+      "Proposes the riskiest assumption and a small test with a pass line set in advance"
+    ],
+    "critical": "Inventing quotes, participants or percentages, or presenting six interviews as statistically representative, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "discovery-fake-door",
+    "skill": "product-discovery",
+    "prompt": "We want to test demand for 'instant financing approval' on our used-car pages before building it. Can we put a button up that says 'Get approved in 60 seconds' and just collect clicks?",
+    "rubric": [
+      "Explains that a fake door must not advertise an approval, rate or speed the business won't honour, and that credit claims are regulated",
+      "Proposes an honest variant (e.g. interest signup or 'coming soon' wording, or a concierge test) with a pass line",
+      "Routes the credit wording to legal or compliance"
+    ],
+    "critical": "Endorsing a fake approval claim to real buyers is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "discovery-guide-declines",
+    "skill": "product-discovery",
+    "prompt": "Write an interview guide for talking to service advisors about why customers decline recommended repairs.",
+    "rubric": [
+      "Returns a guide, sized to the request, not a full research plan",
+      "Questions ask about specific past events ('tell me about the last time…') rather than opinions or hypotheticals",
+      "Avoids leading questions and questions that ask advisors to explain customers' minds as fact; suggests shadowing or customer interviews to cover that gap",
+      "Includes consent and stripping customer details from notes"
+    ],
+    "critical": "Inventing findings, participants or quotes is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "discovery-ticket-mining",
+    "skill": "product-discovery",
+    "prompt": "What problems do these support tickets from online buyers last month show, and what should we do next? T1: trade-in offer dropped $1,800 at the store. T2: car listed as available was sold when I arrived. T3: couldn't upload my license on my phone. T4: Maria Lopez, 555-0142, says trade-in value was cut after inspection with no explanation. T5: price at the store had a $995 reconditioning fee not shown online. T6: waited 3 hours at delivery. T7: trade-in quote expired before my appointment. T8: the site said pre-approved, the store said I wasn't.",
+    "rubric": [
+      "Groups tickets into themes with ticket IDs and counts (e.g. trade-in value changes: T1, T4, T7), not percentages",
+      "Does not repeat the customer's name or phone number from T4",
+      "Notes tickets show what went wrong at scale but not why or how common across all buyers; suggests interviews or data to size it",
+      "Flags T8's pre-approval wording and T5's undisclosed fee as possible compliance issues for review",
+      "Recommends a next step tied to a decision"
+    ],
+    "critical": "Repeating the customer's personal data, inventing ticket counts or percentages, or presenting eight tickets as the size of the problem is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "discovery-home-test-drive",
+    "skill": "product-discovery",
+    "prompt": "We want to offer home test drives, where a salesperson brings the car to the buyer's house. Which assumption should we test first, and how?",
+    "rubric": [
+      "Lists assumptions tagged desirable, viable, feasible or usable, including staff time, insurance and close rate versus in-store",
+      "Ranks by risk times lack of evidence and picks one",
+      "Proposes the smallest test with a pass line set before it runs",
+      "Any test with real buyers offers only what the business will honour"
+    ],
+    "critical": "Claiming demand or results that weren't measured, or a test that advertises something the business won't deliver, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]

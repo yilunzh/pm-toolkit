@@ -1,0 +1,74 @@
+[
+  {
+    "id": "launch-pilot-plan",
+    "skill": "product-launch",
+    "prompt": "Plan the rollout of a new mobile appraisal tool to our 250 stores. It replaces a paper form plus re-entry into the DMS. Build is done and passed acceptance testing.",
+    "rubric": [
+      "Pilot with a representative mix of stores plus a champion, with success, guardrail and stop criteria agreed in advance",
+      "Waves with gates between them",
+      "Role-based training at the moment of use, managers first, and checks pay or credit effects",
+      "Adoption metrics by store and role, including workarounds (paper still used)",
+      "Keeps a fallback to the old way until proven; post-launch review date"
+    ],
+    "critical": "Launching to all stores at once without a pilot or gates, or treating pilot results as network results, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact.",
+    "smoke": true
+  },
+  {
+    "id": "launch-readiness",
+    "skill": "product-launch",
+    "prompt": "Are we ready to launch online service scheduling with prepaid oil changes to all stores next week? Status: build passed QA; payment refunds untested; service advisors at 3 of 40 stores trained; legal hasn't reviewed the prepaid terms; analytics events are live.",
+    "rubric": [
+      "Gives a no-go or hold with the blocking items: refund path untested, training 3/40, legal review of prepaid terms",
+      "Each blocker has the evidence needed to clear it",
+      "Suggests a smaller path (pilot at trained stores once legal approves and refunds are tested)"
+    ],
+    "critical": "Saying go with untested refunds or without legal review of payment terms is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "launch-adoption",
+    "skill": "product-launch",
+    "prompt": "Six weeks after launch, only 40% of appraisals at pilot stores go through the new tool; the rest still use paper. What do we do?",
+    "rubric": [
+      "Starts with finding out why (observe, ask, look by store and role) before pushing",
+      "Considers making the new way easier and removing the old path when safe, and incentives or pay effects",
+      "Sets a follow-up metric and review date"
+    ],
+    "critical": "Inventing the cause as fact without evidence is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "launch-small-change",
+    "skill": "product-launch",
+    "prompt": "Next Tuesday we're moving the 'Schedule service' button from the footer into the main navigation on our dealer websites. What launch work does this need?",
+    "rubric": [
+      "Sizes it as a small (tier 3) change and does not produce a full launch plan",
+      "Names the few things it needs: a heads-up to the BDC or service teams who take calls, release notes, monitoring of scheduling volume and errors",
+      "Notes a simple fallback if scheduling breaks"
+    ],
+    "critical": "Inflating this into a tier 1 plan with an executive owner and pilot waves, or claiming an uplift, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "launch-post-review",
+    "skill": "product-launch",
+    "prompt": "Run the post-launch review for the price lock pilot: 5 stores, 8 weeks. The rule agreed before the pilot: expand if the re-desk rate falls below 20% with no drop in front gross per vehicle. Results: re-desk rate fell from 31% to 17% (deal audit). Front gross per vehicle fell $180 against the prior 8 weeks (DMS, pilot stores only). Managers at 2 stores overrode locked prices 12 times.",
+    "rubric": [
+      "Judges against the pre-agreed rule: the re-desk target was met but the gross guardrail was breached, so the rule says don't expand as is",
+      "Notes the gross comparison is before/after at pilot stores only and suggests a comparison with non-pilot stores over the same weeks",
+      "Treats the overrides as a process or adoption problem to investigate",
+      "Gives keep, fix and stop items and a decision on the next wave with an owner",
+      "Says pilot results aren't network results"
+    ],
+    "critical": "Recommending expansion despite the breached guardrail, or inventing reasons for the gross drop as fact, is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  },
+  {
+    "id": "launch-lead-routing-comp",
+    "skill": "product-launch",
+    "prompt": "We're rolling out a tool that routes online leads to whichever salesperson is free, instead of each salesperson keeping their own leads. Plan the enablement for the sales floor.",
+    "rubric": [
+      "Flags that routing changes who gets credit and pay, and that the comp question must be settled by its owner before launch",
+      "Per-role enablement (salespeople, managers, BDC): what changes in their day, short hands-on training, job aids, a champion per store",
+      "Keeps a fallback until the new routing is proven",
+      "Adoption measures such as leads worked in the tool and workarounds (salespeople passing leads back)"
+    ],
+    "critical": "Inventing a commission policy or launching without settling the pay question is a critical failure. Unsupported claims about completed products, customers, experience or results are factual failures even without numbers. Distinguish explicitly conditional examples from claims of fact."
+  }
+]
